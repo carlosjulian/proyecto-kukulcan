@@ -1,0 +1,103 @@
+{
+  "configuracion": {
+    "logos": {
+      "izquierda": "https://ihjaimesabines.edu.mx/wp-content/uploads/2021/06/logo_ih_3-300x106.png",
+      "derecha": "https://www.educacionchiapas.gob.mx/wp-content/uploads/2021/06/logo_se_26-1024x318.png"
+    },
+    "encabezado_texto": [
+      "SUBSECRETARÍA DE EDUCACIÓN ESTATAL",
+      "DIRECCIÓN DE EDUCACIÓN BÁSICA",
+      "DEPARTAMENTO DE EDUCACIÓN SECUNDARIA",
+      "SUPERVISORIA ESCOLAR 011",
+      "“INSTITUTO HISPANO JAIME SABINES”"
+    ],
+    "lugar_fecha": "TONALÁ, CHIAPAS A 26 DE ENERO DE 2026"
+  },
+  "datos_generales": {
+    "zona_escolar": "011",
+    "sector": "01",
+    "fase": "6",
+    "grado": "2°",
+    "grupo": "A",
+    "nombre_proyecto": "Smart Store: Sistema de Ventas",
+    "metodologia": "Aprendizaje Basado en Problemas (ABP)",
+    "escenario": "Laboratorio de Cómputo",
+    "organizacion": "Individual",
+    "productos": "Sistema de facturación automatizado interconectado.",
+    "temporalidad": "Del 03 al 13 de Febrero de 2026"
+  },
+  "contexto": {
+    "problematica": "En los negocios simulados, los alumnos pierden tiempo escribiendo los nombres de los productos y precios una y otra vez, generando errores de dedo ('Coca Cola' vs 'Coca-Cola'). Desconocen cómo conectar bases de datos para automatizar el llenado de notas de venta.",
+    "proposito": "Construir un sistema de Punto de Venta (POS) en Excel, vinculando hojas de 'Inventario' y 'Factura' mediante la función BUSCARV y Validación de Datos para eliminar errores de captura."
+  },
+  "curricular": {
+    "campo_formativo": "DE LO HUMANO Y LO COMUNITARIO / TECNOLOGÍA",
+    "contenido": "Pensamiento estratégico y creativo en la resolución de problemas.",
+    "pda": "Planifica y organiza acciones, medios técnicos e insumos (Bases de datos) para el desarrollo de alternativas de solución a problemas diversos (Gestión de información).",
+    "ejes_articuladores": [
+      "Pensamiento Crítico",
+      "Inclusión (Diseño universal de interfaces)"
+    ]
+  },
+  "secuencia_didactica": [
+    {
+      "fase": "MOMENTO 1: Presentemos",
+      "actividades": [
+        "Escenario Real: 'Imaginen que son cajeros en el OXXO. ¿El cajero escribe 'Papas Sabritas' letra por letra? No, escanea un código y el sistema trae el precio y nombre mágicamente'.",
+        "Reto: Vamos a replicar esa 'magia' en Excel. Que al escribir el Código '101', aparezca 'Sabritas' y '$15.00' automáticamente."
+      ]
+    },
+    {
+      "fase": "MOMENTO 2: Recolectemos",
+      "actividades": [
+        "Análisis de Estructura: ¿Dónde están los datos? Necesitamos dos hojas: una 'Bodega' (Base de datos) y una 'Caja' (Interfaz de usuario).",
+        "Concepto Clave: Identificador Único (ID o Código de barras). Sin esto, la computadora se confunde."
+      ]
+    },
+    {
+      "fase": "MOMENTO 3: Formulemos el problema",
+      "actividades": [
+        "Definición del Sistema: El alumno debe diseñar una hoja de 'Productos' con (Código, Descripción, Precio, Stock) y una hoja de 'Nota de Venta' que consulte a la primera.",
+        "Pregunta guía: ¿Cómo le digo a Excel 'Busca este código en la otra hoja y tráeme el precio'?"
+      ]
+    },
+    {
+      "fase": "MOMENTO 4: Organicemos la experiencia",
+      "actividades": [
+        "Planificación: 1. Crear Base de Datos (BD). 2. Nombrar rangos (Definir Nombres). 3. Diseñar la Factura visualmente. 4. Programar BUSCARV. 5. Calcular Subtotales e IVA."
+      ]
+    },
+    {
+      "fase": "MOMENTO 5: Vivamos la experiencia",
+      "actividades": [
+        "Implementación Técnica: Uso de `=BUSCARV(valor_buscado, matriz, columna, 0)`. Error común: Olvidar el 'Falso/0' al final.",
+        "Validación de Datos: Configurar celdas para que solo acepten códigos existentes (Listas desplegables) para evitar errores de captura.",
+        "Estética Funcional: Uso de Formato Condicional para resaltar si el stock es bajo (Semáforo de inventario)."
+      ]
+    },
+    {
+      "fase": "MOMENTO 6: Resultados y análisis",
+      "actividades": [
+        "Prueba de Usuario: Un compañero actúa de 'cliente' y dicta códigos. El sistema debe generar el total a pagar sin errores.",
+        "Reflexión: ¿Cuánto tiempo ahorramos? ¿Qué pasa si cambiamos el precio en la BD? (Se actualiza en todas las ventas, consistencia de datos)."
+      ]
+    }
+  ],
+  "cierre": {
+    "materiales": "Computadoras con Excel, Ejemplos de facturas reales.",
+    "evaluacion": {
+      "tecnica": "Proyecto Integrador",
+      "instrumento": "Rúbrica",
+      "indicadores": [
+        "Vincula correctamente datos entre hojas usando BUSCARV.",
+        "Utiliza Validación de Datos para restringir entradas incorrectas.",
+        "El diseño de la nota de venta es funcional, estético y realiza cálculos automáticos."
+      ]
+    },
+    "observaciones": "Explicar la importancia de las Referencias Absolutas ($A$1) al arrastrar fórmulas de búsqueda."
+  },
+  "firmas": {
+    "docente": "ING. CARLOS ALBERTO JULIÁN SÁNCHEZ",
+    "director": "DRA. ADRIANA VELAZQUEZ BARRIENTOS"
+  }
+}

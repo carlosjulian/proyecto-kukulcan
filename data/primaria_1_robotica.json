@@ -1,0 +1,93 @@
+{
+  "configuracion": {
+    "logos": {
+      "izquierda": "https://ihjaimesabines.edu.mx/wp-content/uploads/2021/06/logo_ih_3-300x106.png",
+      "derecha": "https://www.educacionchiapas.gob.mx/wp-content/uploads/2021/06/logo_se_26-1024x318.png"
+    },
+    "encabezado_texto": [
+      "SUBSECRETARIA DE EDUCACIÓN ESTATAL",
+      "DIRECCIÓN DE EDUCACIÓN BÁSICA",
+      "DEPARTAMENTO DE EDUCACIÓN PRIMARIA",
+      "JEFATURA DE SECTOR 008",
+      "SUPERVISORIA ESCOLAR 038"
+    ],
+    "lugar_fecha": "TONALÁ, CHIAPAS A 27 DE ENERO DE 2026"
+  },
+  "datos_generales": {
+    "zona_escolar": "038",
+    "sector": "008",
+    "fase": "3",
+    "grado": "1°",
+    "grupo": "A",
+    "nombre_proyecto": "Mi Comunidad de LEGO: Construyendo Juntos",
+    "metodologia": "Aprendizaje Basado en Indagación (STEAM)",
+    "temporalidad": "Del 03 al 13 de Febrero de 2026"
+  },
+  "contexto": {
+    "problematica": "Se observa una dificultad marcada en la socialización y el trabajo colaborativo; los alumnos muestran resistencia a compartir piezas y a valorar las construcciones ajenas, generando conflictos por la posesión del material.",
+    "proposito": "Fomentar la convivencia armónica y el respeto mediante la construcción libre de una 'ciudad' compartida, donde cada alumno aporte una estructura (casa, puente, nave) utilizando piezas de LEGO."
+  },
+  "curricular": {
+    "campo_formativo": "DE LO HUMANO Y LO COMUNITARIO / TECNOLOGÍA",
+    "contenido": "Herramientas, máquinas e instrumentos como extensión corporal.",
+    "pda": "Explora las posibilidades corporales y la delegación de funciones en herramientas, máquinas, instrumentos y formas de organización para identificar sus funciones y procesos de cambio técnico. / Reconoce el valor de compartir materiales y respetar las creaciones de sus pares.",
+    "ejes_articuladores": [
+      "Inclusión",
+      "Pensamiento Crítico"
+    ]
+  },
+  "secuencia_didactica": [
+    {
+      "fase": "FASE 1: Introducción al tema (Uso de conocimientos previos)",
+      "actividades": [
+        "Círculo de diálogo contextual: Se inicia cuestionando a los alumnos sobre cómo están construidas sus casas y qué edificios existen en Tonalá (mercado, parque, escuela). Se plantea la problemática de la 'escasez': ¿Qué sucede si queremos construir una ciudad gigante pero tenemos pocas piezas?",
+        "Presentación del Reto Colaborativo: 'La Ciudad Compartida'. Se establece que hoy no existen dueños de las piezas; el objetivo es integrar todas las construcciones individuales en una sola maqueta comunitaria."
+      ]
+    },
+    {
+      "fase": "FASE 2: Diseño de investigación y Desarrollo de la indagación",
+      "actividades": [
+        "Clasificación lógica de materiales: En la mesa central (Zona Común), los alumnos agrupan las piezas por atributos (color, tamaño, función: ruedas vs. ladrillos) para facilitar el acceso a todos.",
+        "Establecimiento de Acuerdos de Convivencia: Se define la regla de 'Negociación Pacífica': Si necesito una pieza que tiene un compañero, debo ofrecer un intercambio o pedirla utilizando las palabras mágicas, prohibiendo el arrebato físico."
+      ]
+    },
+    {
+      "fase": "FASE 3: Organizar y estructurar las respuestas",
+      "actividades": [
+        "Construcción de prototipos individuales con visión colectiva: Cada alumno selecciona una estructura (casa, puente, vehículo) y comienza el ensamblaje. El docente monitorea que las piezas fluyan entre los alumnos.",
+        "Dinámica de 'Ingeniería Solidaria': A mitad de la sesión, se realiza una pausa activa donde cada alumno debe observar la construcción de su vecino y ofrecerle una pieza que crea que le puede servir, fomentando la empatía técnica."
+      ]
+    },
+    {
+      "fase": "FASE 4: Presentación de los resultados y Aplicación",
+      "actividades": [
+        "Urbanismo colaborativo: Los alumnos trasladan sus prototipos a la mesa principal y deciden democráticamente dónde colocar cada edificio (ej. 'La escuela debe ir cerca del parque').",
+        "Exposición descriptiva: Cada alumno explica su contribución a la ciudad y destaca públicamente una cualidad positiva de la construcción de otro compañero, validando el esfuerzo ajeno."
+      ]
+    },
+    {
+      "fase": "FASE 5: Metacognición",
+      "actividades": [
+        "Asamblea de reflexión: Se discuten las emociones experimentadas al compartir. ¿Fue difícil prestar mi pieza favorita? ¿Cómo se sintió recibir ayuda?",
+        "Compromiso visual: Elaboración de un cartel grupal con dibujos que representen las normas de convivencia aprendidas (compartir, pedir, agradecer) para futuras sesiones de Robótica."
+      ]
+    }
+  ],
+  "cierre": {
+    "materiales": "Caja surtida de piezas LEGO clásicas (bricks, tejas, ruedas).",
+    "evaluacion": {
+      "tecnica": "Observación sistemática",
+      "instrumento": "Lista de cotejo conductual",
+      "indicadores": [
+        "Solicita el material utilizando 'por favor'.",
+        "Comparte piezas con sus compañeros sin mostrar enojo.",
+        "Respeta la construcción del compañero sin destruirla ni criticarla negativamente."
+      ]
+    },
+    "observaciones": "Intervenir inmediatamente si hay arrebato de piezas, recordando la regla de la 'zona común'."
+  },
+  "firmas": {
+    "docente": "ING. CARLOS ALBERTO JULIÁN SÁNCHEZ",
+    "director": "DR. MANUEL ALEXANDER DOMÍNGUEZ MORALES"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "configuracion": {
+    "logos": {
+      "izquierda": "https://ihjaimesabines.edu.mx/wp-content/uploads/2021/06/logo_ih_3-300x106.png",
+      "derecha": "https://www.educacionchiapas.gob.mx/wp-content/uploads/2021/06/logo_se_26-1024x318.png"
+    },
+    "encabezado_texto": [
+      "SUBSECRETARIA DE EDUCACIÓN ESTATAL",
+      "DIRECCIÓN DE EDUCACIÓN BÁSICA",
+      "DEPARTAMENTO DE EDUCACIÓN PRIMARIA",
+      "JEFATURA DE SECTOR 008",
+      "SUPERVISORIA ESCOLAR 038"
+    ],
+    "lugar_fecha": "TTONALÁ, CHIAPAS A 27 DE ENERO DE 2026"
+  },
+  "datos_generales": {
+    "zona_escolar": "038",
+    "sector": "008",
+    "fase": "3",
+    "grado": "2°",
+    "grupo": "A",
+    "nombre_proyecto": "Biología Mecánica: El Renacuajo que cobra vida",
+    "metodologia": "Aprendizaje Basado en Indagación (STEAM)",
+    "temporalidad": "Del 03 al 13 de Febrero de 2026"
+  },
+  "contexto": {
+    "problematica": "Se identifican conductas de competencia negativa, burlas y falta de compañerismo entre los equipos, lo que obstaculiza el razonamiento lógico necesario para el armado de prototipos funcionales.",
+    "proposito": "Construir y programar un modelo de renacuajo con el kit WeDo 2.0, asignando roles rotativos para asegurar que todos participen y comprendan el mecanismo de empuje sin excluir a nadie."
+  },
+  "curricular": {
+    "campo_formativo": "SABERES Y PENSAMIENTO CIENTÍFICO / TECNOLOGÍA",
+    "contenido": "Herramientas, máquinas e instrumentos y formas de organización.",
+    "pda": "Analiza herramientas y formas de organización como extensión corporal para solucionar problemas. / Colabora respetuosamente en el ensamblaje de mecanismos, valorando el aporte de cada integrante.",
+    "ejes_articuladores": [
+      "Igualdad de Género",
+      "Pensamiento Crítico"
+    ]
+  },
+ "secuencia_didactica": [
+    {
+      "fase": "FASE 1: Introducción al tema (Identificación de la problemática)",
+      "actividades": [
+        "Análisis biológico-mecánico: Observación de un video sobre el movimiento de los renacuajos. Se plantea la pregunta indagatoria: ¿Cómo podemos replicar ese movimiento de 'coleo' utilizando piezas rígidas y un solo motor?",
+        "Disonancia cognitiva: El docente muestra que un motor solo gira en círculos. Se reta a los alumnos a descubrir cómo transformar ese giro en un movimiento de vaivén (izquierda-derecha) para la cola."
+      ]
+    },
+    {
+      "fase": "FASE 2: Diseño de investigación (Roles y Acuerdos)",
+      "actividades": [
+        "Asignación estratégica de Roles Rotativos: Para evitar conflictos, se definen funciones específicas con gafetes: 1. Ingeniero (ensambla), 2. Programador (usa la tablet), 3. Administrador de Piezas (busca en el kit), 4. Mediador (asegura el respeto).",
+        "Investigación del mecanismo: Los equipos exploran el kit WeDo 2.0 para identificar las piezas claves: el motor, el Hub inteligente y los engranajes que servirán como bielas."
+      ]
+    },
+    {
+      "fase": "FASE 3: Organizar y estructurar las respuestas (Construcción)",
+      "actividades": [
+        "Ensamblaje guiado del mecanismo de transmisión: Los alumnos construyen paso a paso el cuerpo del renacuajo, enfocándose en la conexión del eje del motor con las patas traseras.",
+        "Protocolo de Resolución de Conflictos: Si surge una disputa por una pieza o decisión, el 'Mediador' del equipo debe intervenir. Si no se resuelve en 1 minuto, el equipo debe pausar (Time-out) para respirar antes de continuar."
+      ]
+    },
+    {
+      "fase": "FASE 4: Presentación de los resultados (Programación y Prueba)",
+      "actividades": [
+        "Alfabetización computacional: El 'Programador' crea la secuencia lógica en la tablet (Inicio -> Potencia de Motor -> Bucle) para dar vida al modelo, ajustando la velocidad para simular nado tranquilo o huida.",
+        "Validación experimental: Se colocan los renacuajos en el suelo. Los alumnos observan y registran si el mecanismo de empuje funciona o si las patas resbalan, proponiendo mejoras in situ (ej. cambiar gomas de las patas)."
+      ]
+    },
+    {
+      "fase": "FASE 5: Metacognición",
+      "actividades": [
+        "Círculo de apreciación (Feedback Sandwich): Cada equipo comparte: 1. Algo que hicieron muy bien juntos, 2. Un momento difícil donde pelearon, 3. Cómo lo resolvieron.",
+        "Cierre conceptual: El docente refuerza la conexión entre la biología (anatomía del renacuajo) y la ingeniería (mecanismo de biela-manivela) utilizada."
+      ]
+    }
+  ],
+  "cierre": {
+    "materiales": "Kits LEGO Education WeDo 2.0, Tablets con software WeDo.",
+    "evaluacion": {
+      "tecnica": "Observación participante",
+      "instrumento": "Rúbrica de Convivencia y Desempeño",
+      "indicadores": [
+        "Respeta los turnos y roles asignados dentro del equipo.",
+        "Evita comentarios ofensivos o burlas hacia el trabajo de otros.",
+        "Explica correctamente cómo el motor mueve las patas del modelo."
+      ]
+    },
+    "observaciones": "Estar atento a los 'líderes negativos' para redirigir su energía hacia el rol de Mediador o Ayudante."
+  },
+  "firmas": {
+    "docente": "ING. CARLOS ALBERTO JULIÁN SÁNCHEZ",
+    "director": "DR. MANUEL ALEXANDER DOMÍNGUEZ MORALES"
+  }
+}

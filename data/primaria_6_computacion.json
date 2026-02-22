@@ -1,0 +1,100 @@
+{
+  "configuracion": {
+    "logos": {
+      "izquierda": "https://ihjaimesabines.edu.mx/wp-content/uploads/2021/06/logo_ih_3-300x106.png",
+      "derecha": "https://www.educacionchiapas.gob.mx/wp-content/uploads/2021/06/logo_se_26-1024x318.png"
+    },
+    "encabezado_texto": [
+      "SUBSECRETARIA DE EDUCACIÓN ESTATAL",
+      "DIRECCIÓN DE EDUCACIÓN BÁSICA",
+      "DEPARTAMENTO DE EDUCACIÓN PRIMARIA",
+      "JEFATURA DE SECTOR 008",
+      "SUPERVISORIA ESCOLAR 038"
+    ],
+    "lugar_fecha": "TONALÁ, CHIAPAS A 27 DE ENERO DE 2026"
+  },
+  "datos_generales": {
+    "zona_escolar": "038",
+    "sector": "008",
+    "fase": "5",
+    "grado": "6°",
+    "grupo": "A",
+    "nombre_proyecto": "Analistas de Datos: La Verdad en Gráficas",
+    "metodologia": "Aprendizaje Basado en Problemas (ABP)",
+    "temporalidad": "Del 03 al 13 de Febrero de 2026"
+  },
+  "contexto": {
+    "problematica": "El grupo presenta dificultades para el orden y la escucha activa. Ante grandes cantidades de información (opiniones, votos), se genera caos. Desconocen herramientas para procesar datos numéricos y convertirlos en información visual (gráficas) para la toma de decisiones.",
+    "proposito": "Gestionar una base de datos sencilla en Excel, utilizando fórmulas estadísticas (Suma, Promedio) y gráficos de barras para demostrar cómo el orden de los datos permite interpretar la realidad objetivamente."
+  },
+  "curricular": {
+    "campo_formativo": "SABERES Y PENSAMIENTO CIENTÍFICO / TECNOLOGÍA",
+    "contenido": "Organización e interpretación de datos.",
+    "pda": "Recopila datos de su entorno, los procesa en hojas de cálculo utilizando fórmulas (Suma, Promedio) y construye representaciones gráficas para comunicar resultados.",
+    "ejes_articuladores": [
+      "Pensamiento Crítico",
+      "Inclusión (escuchar la opinión de todos)"
+    ]
+  },
+  "secuencia_didactica": [
+    {
+      "fase": "MOMENTO 1: Presentemos (Caos vs Orden)",
+      "actividades": [
+        "Dinámica Detonadora: El docente pregunta '¿Cuál es la mejor comida chatarra?'. Se permite que todos hablen a la vez por 10 segundos. Reflexión: ¿Alguien entendió algo? ¿Quién ganó? Nadie sabe porque hubo desorden.",
+        "Introducción a Excel: Presentación de la herramienta como una 'Calculadora Gigante' que pone orden al caos."
+      ]
+    },
+    {
+      "fase": "MOMENTO 2: Recolectemos (Datos Reales)",
+      "actividades": [
+        "Encuesta Ordenada: Se realiza la votación nuevamente, pero anotando los datos en el pizarrón (Pizza: 12, Tacos: 8, Hamburguesa: 5).",
+        "Saberes previos: ¿Cómo sumamos esto rápido? ¿Cómo sabemos el promedio de edad del salón? Identificación de celdas (A1, B5) y filas."
+      ]
+    },
+    {
+      "fase": "MOMENTO 3: Formulemos el problema",
+      "actividades": [
+        "Reto del Analista: 'Un director de empresa no lee hojas llenas de números, quiere ver dibujos (gráficas) que le digan la respuesta en 1 segundo. Vamos a convertir nuestros votos en esa imagen'."
+      ]
+    },
+    {
+      "fase": "MOMENTO 4: Organicemos la experiencia",
+      "actividades": [
+        "Plan de Vuelo: 1. Capturar los datos en Excel (Cuidando ortografía). 2. Usar fórmulas para totales. 3. Insertar la gráfica. 4. Interpretar (Dar conclusiones).",
+        "Regla de Oro del Laboratorio: 'El que no sigue la instrucción paso a paso, su gráfica saldrá en blanco'. (Estrategia para control de grupo)."
+      ]
+    },
+    {
+      "fase": "MOMENTO 5: Vivamos la experiencia (Ejecución)",
+      "actividades": [
+        "Captura de Base de Datos: Escribir los encabezados (Comida, Votos) y llenar la información.",
+        "Magia Matemática: Introducción del signo '=' para iniciar fórmulas. Uso de `=SUMA(seleccionar celdas)` para el total y `=PROMEDIO()` para análisis extra.",
+        "Visualización: Selección correcta de datos (sin el total) -> Insertar -> Gráfico de Barras 2D. Personalización de colores y Título del Gráfico."
+      ]
+    },
+    {
+      "fase": "MOMENTO 6: Resultados y análisis",
+      "actividades": [
+        "Interpretación: Viendo la gráfica, ¿cuál es la barra más alta? ¿Por qué es más fácil entender la gráfica que la lista de números?",
+        "Cierre conductual: 'Las matemáticas y la informática nos ayudan a ponernos de acuerdo objetivamente, sin necesidad de gritar'."
+      ]
+    }
+  ],
+  "cierre": {
+    "materiales": "Computadoras con Excel, Pizarrón, Datos de la encuesta generada en clase.",
+    "evaluacion": {
+      "tecnica": "Producción digital",
+      "instrumento": "Lista de cotejo",
+      "indicadores": [
+        "Captura los datos en las celdas correctas manteniendo orden.",
+        "Aplica la fórmula =SUMA() o =PROMEDIO() obteniendo el resultado correcto.",
+        "Genera un gráfico que corresponde a los datos seleccionados y contiene título."
+      ]
+    },
+    "observaciones": "El error más común es graficar el 'Total' junto con los datos, lo que aplana las otras barras. Verificar que seleccionen solo las categorías y valores unitarios."
+  },
+  "firmas": {
+    "docente": "ING. CARLOS ALBERTO JULIÁN SÁNCHEZ",
+    "director": "DR. MANUEL ALEXANDER DOMÍNGUEZ MORALES"
+  }
+}

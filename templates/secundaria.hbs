@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+        body { font-family: 'Roboto', sans-serif; -webkit-print-color-adjust: exact; }
+        @media print {
+            .page-break { page-break-before: always; }
+            .avoid-break { break-inside: avoid; }
+        }
+        .borde-tabla { border: 1px solid black; }
+    </style>
+</head>
+<body class="bg-white text-xs"> 
+
+    <div class="max-w-[21.59cm] mx-auto p-8 min-h-[27.94cm]">
+        
+        <header class="flex justify-between items-center mb-4 pb-2 border-b-2 border-black">
+            <div class="w-1/5 flex justify-center">
+                <img src="{{configuracion.logos.izquierda}}" class="h-16 object-contain">
+            </div>
+            <div class="w-3/5 text-center font-bold text-[10px] uppercase leading-tight">
+                {{#each configuracion.encabezado_texto}}
+                    <p>{{this}}</p>
+                {{/each}}
+            </div>
+            <div class="w-1/5 flex justify-center">
+                <img src="{{configuracion.logos.derecha}}" class="h-16 object-contain">
+            </div>
+        </header>
+
+        <div class="grid grid-cols-4 gap-0 border border-black mb-4">
+            
+            <div class="p-1 border-r border-b border-black font-bold bg-[#FBB84C]">Zona Escolar:</div>
+            <div class="p-1 border-r border-b border-black">{{datos_generales.zona_escolar}}</div>
+            <div class="p-1 border-r border-b border-black font-bold bg-[#FBB84C]">Sector:</div>
+            <div class="p-1 border-b border-black">{{datos_generales.sector}}</div>
+
+            <div class="p-1 border-r border-b border-black font-bold bg-[#FBB84C]">Fase:</div>
+            <div class="p-1 border-r border-b border-black">{{datos_generales.fase}}</div>
+            <div class="p-1 border-r border-b border-black font-bold bg-[#FBB84C]">Grado y Grupo:</div>
+            <div class="p-1 border-b border-black">{{datos_generales.grado}} "{{datos_generales.grupo}}"</div>
+
+            <div class="col-span-1 p-1 border-r border-b border-black font-bold bg-[#FBB84C]">Nombre del Proyecto:</div>
+            <div class="col-span-3 p-1 border-b border-black font-bold uppercase">{{datos_generales.nombre_proyecto}}</div>
+
+            <div class="col-span-1 p-1 border-r border-b border-black font-bold bg-[#FBB84C]">Metodología:</div>
+            <div class="col-span-3 p-1 border-b border-black">{{datos_generales.metodologia}}</div>
+
+            <div class="col-span-1 p-1 border-r border-b border-black font-bold bg-[#FBB84C]">Escenario:</div>
+            <div class="col-span-1 p-1 border-r border-b border-black">{{datos_generales.escenario}}</div>
+            <div class="col-span-1 p-1 border-r border-b border-black font-bold bg-[#FBB84C]">Organización:</div>
+            <div class="col-span-1 p-1 border-b border-black">{{datos_generales.organizacion}}</div>
+
+            <div class="col-span-1 p-1 border-r border-b border-black font-bold bg-[#FBB84C]">Producto(s):</div>
+            <div class="col-span-3 p-1 border-b border-black font-bold text-blue-900">{{datos_generales.productos}}</div>
+
+            <div class="col-span-4 p-1 border-b border-black bg-gray-100 font-bold text-center border-t-2">CONTEXTUALIZACIÓN</div>
+            <div class="col-span-4 p-2 border-b border-black text-justify leading-snug">
+                <p><strong>Problemática:</strong> {{contexto.problematica}}</p>
+                <p class="mt-1"><strong>Propósito:</strong> {{contexto.proposito}}</p>
+            </div>
+            
+            <div class="col-span-1 p-1 border-r border-black font-bold bg-[#FBB84C]">Temporalidad:</div>
+            <div class="col-span-3 p-1">{{datos_generales.temporalidad}}</div>
+        </div>
+
+        <table class="w-full border-collapse border border-black mb-4">
+            <thead>
+                <tr class="bg-gray-200 text-center">
+                    <th class="border border-black p-1 w-1/4">Campo Formativo</th>
+                    <th class="border border-black p-1 w-1/4">Contenido</th>
+                    <th class="border border-black p-1 w-1/2">PDA (Procesos de Desarrollo)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="border border-black p-2 align-top font-bold text-center">{{curricular.campo_formativo}}</td>
+                    <td class="border border-black p-2 align-top">{{curricular.contenido}}</td>
+                    <td class="border border-black p-2 align-top text-justify">{{curricular.pda}}</td>
+                </tr>
+                <tr>
+                    <td class="border border-black p-1 bg-gray-200 font-bold" colspan="3">Ejes Articuladores:</td>
+                </tr>
+                <tr>
+                    <td class="border border-black p-2" colspan="3">
+                        <ul class="list-disc ml-4 flex flex-wrap gap-4">
+                            {{#each curricular.ejes_articuladores}}
+                                <li>{{this}}</li>
+                            {{/each}}
+                        </ul>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="mb-4">
+            <h3 class="font-bold border border-black bg-gray-800 text-white p-1 text-center uppercase">Secuencia Didáctica</h3>
+            <div class="border border-black p-2">
+                {{#each secuencia_didactica}}
+                <div class="mb-4 avoid-break">
+                    <div class="font-bold text-blue-900 border-b border-blue-200 mb-1">{{this.fase}}</div>
+                    <ul class="list-decimal ml-5 mt-1 text-justify space-y-1">
+                        {{#each this.actividades}}
+                            <li>{{this}}</li>
+                        {{/each}}
+                    </ul>
+                </div>
+                {{/each}}
+            </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-4 mb-6 avoid-break">
+            <div class="border border-black p-2">
+                <h4 class="font-bold bg-gray-200 text-center mb-2">Evaluación</h4>
+                <p><strong>Técnica:</strong> {{cierre.evaluacion.tecnica}}</p>
+                <p><strong>Instrumento:</strong> {{cierre.evaluacion.instrumento}}</p>
+                <p class="font-bold mt-2">Indicadores:</p>
+                <ul class="list-disc ml-4">
+                    {{#each cierre.evaluacion.indicadores}}
+                        <li>{{this}}</li>
+                    {{/each}}
+                </ul>
+            </div>
+            <div class="border border-black p-2">
+                <h4 class="font-bold bg-gray-200 text-center mb-2">Materiales y Recursos</h4>
+                <p>{{cierre.materiales}}</p>
+                <h4 class="font-bold bg-gray-200 text-center mb-2 mt-2">Observaciones</h4>
+                <p>{{cierre.observaciones}}</p>
+            </div>
+        </div>
+
+        <div class="mt-8 grid grid-cols-2 gap-12 text-center avoid-break">
+            <div>
+                <div class="border-t border-black w-3/4 mx-auto pt-2 font-bold">{{firmas.docente}}</div>
+                <div class="text-[10px]">DOCENTE DE TECNOLOGÍA</div>
+            </div>
+            <div>
+                <div class="border-t border-black w-3/4 mx-auto pt-2 font-bold">{{firmas.director}}</div>
+                <div class="text-[10px]">DIRECTORA TÉCNICA</div>
+            </div>
+        </div>
+        
+        <div class="text-center mt-8 text-[10px] italic text-gray-500">
+            {{configuracion.lugar_fecha}}
+        </div>
+
+    </div>
+</body>
+</html>

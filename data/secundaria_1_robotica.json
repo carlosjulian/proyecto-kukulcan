@@ -1,0 +1,96 @@
+{
+  "configuracion": {
+    "logos": {
+      "izquierda": "https://ihjaimesabines.edu.mx/wp-content/uploads/2021/06/logo_ih_3-300x106.png",
+      "derecha": "https://www.educacionchiapas.gob.mx/wp-content/uploads/2021/06/logo_se_26-1024x318.png"
+    },
+    "encabezado_texto": [
+      "SUBSECRETARÍA DE EDUCACIÓN ESTATAL",
+      "DIRECCIÓN DE EDUCACIÓN BÁSICA",
+      "DEPARTAMENTO DE EDUCACIÓN SECUNDARIA",
+      "SUPERVISORIA ESCOLAR 011",
+      "“INSTITUTO HISPANO JAIME SABINES”"
+    ],
+    "lugar_fecha": "TONALÁ, CHIAPAS A 26 DE ENERO DE 2026"
+  },
+  "datos_generales": {
+    "zona_escolar": "011",
+    "sector": "01",
+    "fase": "6",
+    "grado": "1°",
+    "grupo": "A",
+    "nombre_proyecto": "Velocista Autónomo: Seguidor de Línea (Etapa 1)",
+    "metodologia": "Aprendizaje Basado en Indagación (STEAM)",
+    "escenario": "Laboratorio de Robótica",
+    "organizacion": "Equipos de 4 integrantes",
+    "productos": "Diseño del chasis en papel cascarón y Diagrama esquemático de conexión.",
+    "temporalidad": "Del 03 al 13 de Febrero de 2026"
+  },
+  "contexto": {
+    "problematica": "Los alumnos desconocen la lógica de control para la navegación autónoma. Se requiere que comprendan cómo un arreglo de sensores infrarrojos puede tomar decisiones de dirección sin intervención humana.",
+    "proposito": "Iniciar la construcción de un robot seguidor de línea, diseñando un chasis aerodinámico y comprendiendo la función del Puente H L293D para el control de motores."
+  },
+  "curricular": {
+    "campo_formativo": "DE LO HUMANO Y LO COMUNITARIO / TECNOLOGÍA",
+    "contenido": "Herramientas, máquinas e instrumentos como extensión corporal.",
+    "pda": "Explora las posibilidades corporales y la delegación de funciones en herramientas, máquinas e instrumentos para identificar sus funciones y procesos de cambio técnico. [cite: 64]",
+    "ejes_articuladores": [
+      "Pensamiento Crítico",
+      "Artes y experiencias estéticas (Diseño del chasis)"
+    ]
+  },
+  "secuencia_didactica": [
+    {
+      "fase": "FASE 1: Introducción al tema (Sesión 1 - Teoría)",
+      "actividades": [
+        "Fundamentación de la Optoelectrónica: Explicación detallada del funcionamiento de los sensores infrarrojos (Emisor y Receptor). ¿Por qué el color negro absorbe la luz y el blanco la refleja? Análisis del módulo de 5 sensores de Steren y su pinout (Salidas Digitales).",
+        "Introducción al Driver de Potencia: Análisis del Chip L293D (Puente H). Se explica por qué el Arduino no puede mover los motores directamente (falta de corriente) y cómo este chip actúa como 'músculo' intermedio."
+      ]
+    },
+    {
+      "fase": "FASE 2: Diseño de investigación (Sesión 1 - Bocetaje)",
+      "actividades": [
+        "Ingeniería del Chasis: Los equipos realizan bocetos en su cuaderno de la forma del robot. Deben considerar la ubicación de la batería (centro de gravedad), la posición de los motores TT y la barra de sensores frontal.",
+        "Planificación de materiales: Revisión del inventario (Arduino Nano/Uno, L293D, Motores TT, Ruedas, Papel Cascarón). Se asigna la tarea de traer el papel cascarón cortado para la siguiente clase."
+      ]
+    },
+    {
+      "fase": "FASE 3: Organizar y estructurar (Sesión 2 - Construcción Inicial)",
+      "actividades": [
+        "Corte y Pintura del Chasis: Sobre el papel cascarón, los alumnos trazan las medidas precisas para los orificios de los motores y los cables. Se inicia el proceso de pintura y personalización estética del robot (Aerodinámica visual).",
+        "Montaje Mecánico Preliminar: Fijación de los soportes de los motores TT al chasis utilizando silicón o tornillería, asegurando la alineación perfecta de las ruedas para evitar desviaciones."
+      ]
+    },
+    {
+      "fase": "FASE 4: Presentación de resultados (Sesión 2 - Validación)",
+      "actividades": [
+        "Revisión de Estructura: El docente verifica la rigidez del chasis de papel cascarón. ¿Soporta el peso de las baterías? Si se dobla, se instruye reforzar con doble capa.",
+        "Pre-visualización del Circuito: Los alumnos colocan los componentes (Arduino, Protoboard, Sensores) sobre el chasis sin pegarlos, para validar la distribución del espacio (Layout)."
+      ]
+    },
+    {
+      "fase": "FASE 5: Metacognición (Cierre Parcial)",
+      "actividades": [
+        "Bitácora de Ingeniería: Registro de los avances. ¿Qué dificultades encontraron al cortar el papel cascarón? ¿Por qué decidieron esa forma para el chasis?",
+        "Proyección: Se establece la meta para la siguiente etapa: 'Soldadura de cables y conexión del Puente H'."
+      ]
+    }
+  ],
+  "cierre": {
+    "materiales": "Papel Cascarón, Pinturas, Motores TT, L293D, Regleta de 5 sensores IR, Arduino, Baterías.",
+    "evaluacion": {
+      "tecnica": "Revisión de Prototipo (Fase Estructural)",
+      "instrumento": "Lista de cotejo",
+      "indicadores": [
+        "Explica correctamente la diferencia entre sensor (entrada) y actuador (salida).",
+        "El diseño del chasis es simétrico y estructuralmente sólido.",
+        "Identifica los pines de conexión del Puente H L293D."
+      ]
+    },
+    "observaciones": "Hacer énfasis en que el papel cascarón debe estar bien seco antes de montar la electrónica para evitar cortos o deformaciones."
+  },
+  "firmas": {
+    "docente": "ING. CARLOS ALBERTO JULIÁN SÁNCHEZ",
+    "director": "DRA. ADRIANA VELAZQUEZ BARRIENTOS"
+  }
+}

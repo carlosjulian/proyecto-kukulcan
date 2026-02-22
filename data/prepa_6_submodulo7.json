@@ -1,0 +1,73 @@
+{
+  "configuracion": {
+    "logos": {
+      "izquierda": "https://ihjaimesabines.edu.mx/wp-content/uploads/2021/06/logo_ih_3-300x106.png",
+      "derecha": "https://www.educacionchiapas.gob.mx/wp-content/uploads/2021/06/logo_se_26-1024x318.png"
+    },
+    "encabezado_texto": [
+      "SUBSECRETARÍA DE EDUCACIÓN ESTATAL",
+      "DIRECCIÓN DE EDUCACIÓN MEDIA SUPERIOR",
+      "“INSTITUTO HISPANO JAIME SABINES”"
+    ],
+    "supervisoria": "NIVEL PREPARATORIA",
+    "lugar_fecha": "TONALÁ, CHIAPAS A 26 DE ENERO DE 2026"
+  },
+  "datos_generales": {
+    "docente": "ING. CARLOS ALBERTO JULIÁN SÁNCHEZ",
+    "temporalidad": "DEL 03 DE FEBRERO AL 13 DE FEBRERO DE 2026",
+    "semestre": "6°",
+    "uac": "SUBMÓDULO VII: INTRODUCCIÓN A LA VISIÓN ARTIFICIAL",
+    "grupo": "A",
+    "sesiones": "4"
+  },
+  "curricular": {
+    "progresion": "Integra los métodos básicos de programación del procesamiento de imágenes para proponer soluciones de visión artificial en diversos contextos, educativos e industriales, favoreciendo el trabajo colaborativo de forma creativa e innovadora.",
+    "categorias": [
+      "Algoritmos de Procesamiento",
+      "Sensores Avanzados (ESP32)"
+    ],
+    "subcategorias": [
+      "Adquisición de Datos",
+      "Programación de Microcontroladores de 32 bits"
+    ],
+    "aprendizaje_trayectoria": "Implementa algoritmos para la creación y filtrado de datos en sistemas embebidos, resolviendo situaciones en el ámbito educativo e industrial[cite: 695].",
+    "metas_aprendizaje": [
+      "Configura el entorno de desarrollo para el microcontrolador ESP32.",
+      "Interpreta lecturas de sensores infrarrojos como señales digitales de 'visión' básica."
+    ],
+    "contenidos": "Introducción al ESP32 vs Arduino. Configuración de pines (GPIO). Lectura de sensores de reflectancia (QTR o módulos IR) como sistema de percepción."
+  },
+  "contexto": {
+    "problematica": "Los alumnos requieren transitar de microcontroladores básicos (8 bits) a sistemas más potentes (32 bits) capaces de procesar visión y datos complejos. Necesitan configurar el ESP32 para el proyecto 'Pre-Velocista'."
+  },
+  "didactica": {
+    "preguntas_detonadoras": "¿Cómo 've' un robot una línea negra a alta velocidad? ¿Por qué usamos un ESP32 en lugar de un Arduino Uno para tareas rápidas?",
+    "ambientes": "Laboratorio de Electrónica.",
+    "recursos": "Módulo ESP32, Cable USB-C, Computadoras con IDE Arduino, Sensores IR.",
+    "estrategias": "Aprendizaje Basado en Proyectos (ABP), Práctica Guiada.",
+    "situaciones": [
+      {
+        "fase": "APERTURA (Sesión 1)",
+        "descripcion": "Encuadre del Módulo IV. Introducción al 'Pre-Velocista': un robot que requiere reflejos rápidos. Comparativa técnica: Arduino Nano (16 Mhz) vs ESP32 (240 Mhz). Instalación de drivers para ESP32 en las laptops."
+      },
+      {
+        "fase": "DESARROLLO (Sesión 2-3)",
+        "descripcion": "Configuración del 'Ojo' del Robot: Conexión de la regleta de sensores al ESP32. Programación de un script de lectura analógica para calibrar el umbral (Blanco vs Negro). Visualización de datos en el Serial Plotter."
+      },
+      {
+        "fase": "CIERRE (Sesión 4)",
+        "descripcion": "Prueba de Percepción: El ESP32 debe encender un LED específico dependiendo de qué sensor de la regleta detecta la línea. Validación de la velocidad de lectura."
+      }
+    ]
+  },
+  "evaluacion": {
+    "tecnica": "Ejecución Práctica",
+    "instrumento": "Lista de Cotejo",
+    "transversalidad": "Matemáticas (Lógica booleana), Inglés (Datasheets).",
+    "evidencias": "Código de lectura de sensores funcionando en ESP32, Tabla de valores de calibración."
+  },
+  "firmas": {
+    "docente": "ING. CARLOS ALBERTO JULIÁN SÁNCHEZ",
+    "director": "DRA. ADRIANA VELAZQUEZ BARRIENTOS"
+  }
+}

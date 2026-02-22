@@ -1,0 +1,89 @@
+{
+  "configuracion": {
+    "logos": {
+      "izquierda": "https://ihjaimesabines.edu.mx/wp-content/uploads/2021/06/logo_ih_3-300x106.png",
+      "derecha": "https://www.educacionchiapas.gob.mx/wp-content/uploads/2021/06/logo_se_26-1024x318.png"
+    },
+    "encabezado_texto": [
+      "SUBSECRETARIA DE EDUCACIÓN ESTATAL",
+      "DIRECCIÓN DE EDUCACIÓN BÁSICA",
+      "DEPARTAMENTO DE EDUCACIÓN PRIMARIA",
+      "JEFATURA DE SECTOR 008",
+      "SUPERVISORIA ESCOLAR 038"
+    ],
+    "lugar_fecha": "TONALÁ, CHIAPAS A 27 DE ENERO DE 2026"
+  },
+  "datos_generales": {
+    "zona_escolar": "038",
+    "sector": "008",
+    "fase": "5",
+    "grado": "6°",
+    "grupo": "A",
+    "nombre_proyecto": "Analistas de Datos: La Encuesta de la Clase",
+    "metodologia": "Aprendizaje Basado en Proyectos Comunitarios",
+    "temporalidad": "Del 03 al 13 de Febrero de 2026"
+  },
+  "contexto": {
+    "problematica": "Los alumnos tienen dificultades para identificar tendencias en grandes volúmenes de datos y desconocen cómo procesar información 'cruda' para convertirla en gráficos interpretables.",
+    "proposito": "Gestionar una base de datos sencilla utilizando fórmulas estadísticas (Promedio, Máximo) y construir gráficos de barras para la toma de decisiones."
+  },
+  "curricular": {
+    "campo_formativo": "SABERES Y PENSAMIENTO CIENTÍFICO",
+    "contenido": "Organización e interpretación de datos (Estadística).",
+    "pda": "Recopila datos de su entorno, los procesa en tablas utilizando fórmulas estadísticas y construye representaciones gráficas (barras/pastel) para interpretar tendencias.",
+    "ejes_articuladores": [
+      "Pensamiento Crítico",
+      "Inclusión"
+    ]
+  },
+  "secuencia_didactica": [
+    {
+      "fase": "FASE 1: Presentemos",
+      "actividades": [
+        "Detonante: Realizar la pregunta '¿Cuál es el videojuego favorito del salón?' y anotar respuestas desordenadas en el pizarrón.",
+        "Reflexión: Discutir por qué es difícil saber quién ganó cuando los datos están desordenados."
+      ]
+    },
+    {
+      "fase": "FASE 2: Recolectemos",
+      "actividades": [
+        "Encuesta Rápida: Votación a mano alzada y conteo manual en el pizarrón.",
+        "Recuperación de saberes previos: Tablas de conteo y sumas básicas."
+      ]
+    },
+    {
+      "fase": "FASE 3: Formulemos el Problema",
+      "actividades": [
+        "Reto del Analista: Explicar que un director no tiene tiempo de leer listas, necesita imágenes (gráficas).",
+        "Definición del objetivo: Transformar nuestra lista de papel en un Excel profesional."
+      ]
+    },
+    {
+      "fase": "FASE 5: Vivamos la experiencia (Laboratorio)",
+      "actividades": [
+        "Apertura de Excel y captura de datos crudos.",
+        "Uso de fórmula =PROMEDIO() y =MAX().",
+        "Selección de rangos e inserción de Gráfico de Barras.",
+        "Personalización de colores y títulos del gráfico."
+      ]
+    }
+  ],
+  "cierre": {
+    "materiales": "Computadoras con Excel instalado, Cañón proyector, Pizarrón.",
+    "evaluacion": {
+      "tecnica": "Análisis de Desempeño",
+      "instrumento": "Rúbrica / Escala Estimativa",
+      "indicadores": [
+        "Limpieza de la base de datos.",
+        "Uso correcto de fórmulas.",
+        "El gráfico corresponde a los datos seleccionados.",
+        "Interpretación verbal de los resultados."
+      ]
+    },
+    "observaciones": "Verificar que los alumnos no grafiquen la celda de 'TOTAL', ya que distorsiona la gráfica."
+  },
+  "firmas": {
+    "docente": "ING. CARLOS ALBERTO JULIÁN SÁNCHEZ",
+    "director": "DR. MANUEL ALEXANDER DOMÍNGUEZ MORALES"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "configuracion": {
+    "logos": {
+      "izquierda": "https://ihjaimesabines.edu.mx/wp-content/uploads/2021/06/logo_ih_3-300x106.png",
+      "derecha": "https://www.educacionchiapas.gob.mx/wp-content/uploads/2021/06/logo_se_26-1024x318.png"
+    },
+    "encabezado_texto": [
+      "SUBSECRETARÍA DE EDUCACIÓN ESTATAL",
+      "DIRECCIÓN DE EDUCACIÓN MEDIA SUPERIOR",
+      "“INSTITUTO HISPANO JAIME SABINES”"
+    ],
+    "supervisoria": "NIVEL PREPARATORIA",
+    "lugar_fecha": "TONALÁ, CHIAPAS A 26 DE ENERO DE 2026"
+  },
+  "datos_generales": {
+    "docente": "ING. CARLOS ALBERTO JULIÁN SÁNCHEZ",
+    "temporalidad": "DEL 03 DE FEBRERO AL 13 DE FEBRERO DE 2026",
+    "semestre": "4°",
+    "uac": "TALLER DE CULTURA DIGITAL",
+    "grupo": "A",
+    "sesiones": "4"
+  },
+  "curricular": {
+    "progresion": "1. Aplica herramientas digitales y recursos tecnológicos para la resolución de problemas académicos y de su entorno, fomentando el pensamiento algorítmico y la creatividad.",
+    "categorias": [
+      "Pensamiento Algorítmico",
+      "Creatividad Digital"
+    ],
+    "subcategorias": [
+      "Resolución de Problemas",
+      "Diseño de Soluciones"
+    ],
+    "aprendizaje_trayectoria": "Soluciona problemas de su entorno utilizando el pensamiento y lenguaje algorítmico y diseña soluciones digitales.",
+    "metas_aprendizaje": [
+      "M1. Diseña algoritmos y diagramas de flujo que representen la solución a un problema específico.",
+      "M2. Utiliza software de programación por bloques para simular el comportamiento de sistemas automatizados."
+    ],
+    "contenidos": "Algoritmos: Definición y características. Diagramas de Flujo (Inicio, Proceso, Decisión). Bloques de programación en EV3 (Bucle, Interruptor/Condicional)."
+  },
+  "contexto": {
+    "problematica": "Los estudiantes deben construir una máquina de disparo, pero carecen de la lógica secuencial necesaria para automatizarla. Necesitan aprender a estructurar el pensamiento (Algoritmo) antes de programar."
+  },
+  "didactica": {
+    "preguntas_detonadoras": "¿Cómo sabe una máquina cuándo disparar? ¿Qué pasos lógicos debe seguir un robot para lanzar un objeto repetidamente?",
+    "ambientes": "Aula de Cómputo con software instalado.",
+    "recursos": "Pizarrón, Software EV3 Classroom, Proyector.",
+    "estrategias": "Aprendizaje Basado en Problemas (ABP), Modelado lógico.",
+    "situaciones": [
+      {
+        "fase": "APERTURA (Sesión 1)",
+        "descripcion": "Presentación del Reto: 'Máquina de Disparo Automatizada'. Análisis del problema: No es solo lanzar, es recargar, apuntar y disparar. ¿Cuál es el orden lógico?"
+      },
+      {
+        "fase": "DESARROLLO (Sesión 2-3)",
+        "descripcion": "Taller de Diagramas de Flujo: En papel y luego en digital (Lucidchart o Word), los alumnos diseñan el flujo: Inicio -> Esperar Botón -> Activar Motor A (Cargar) -> Esperar 1 seg -> Activar Motor B (Disparar) -> Repetir."
+      },
+      {
+        "fase": "CIERRE (Sesión 4)",
+        "descripcion": "Traducción a Bloques: Identificar en el software EV3 qué bloques corresponden a su diagrama (Bloque Motor Grande, Bloque Esperar, Bloque Bucle). Crear el primer 'programa beta'."
+      }
+    ]
+  },
+  "evaluacion": {
+    "tecnica": "Análisis de producción",
+    "instrumento": "Rúbrica",
+    "transversalidad": "Matemáticas (Lógica), Inglés (Comandos de programación).",
+    "evidencias": "Diagrama de flujo del sistema de disparo, Programa en software EV3 (archivo .ev3)."
+  },
+  "firmas": {
+    "docente": "ING. CARLOS ALBERTO JULIÁN SÁNCHEZ",
+    "director": "DRA. ADRIANA VELAZQUEZ BARRIENTOS"
+  }
+}

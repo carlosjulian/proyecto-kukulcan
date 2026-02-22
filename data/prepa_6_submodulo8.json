@@ -1,0 +1,73 @@
+{
+  "configuracion": {
+    "logos": {
+      "izquierda": "https://ihjaimesabines.edu.mx/wp-content/uploads/2021/06/logo_ih_3-300x106.png",
+      "derecha": "https://www.educacionchiapas.gob.mx/wp-content/uploads/2021/06/logo_se_26-1024x318.png"
+    },
+    "encabezado_texto": [
+      "SUBSECRETARÍA DE EDUCACIÓN ESTATAL",
+      "DIRECCIÓN DE EDUCACIÓN MEDIA SUPERIOR",
+      "“INSTITUTO HISPANO JAIME SABINES”"
+    ],
+    "supervisoria": "NIVEL PREPARATORIA",
+    "lugar_fecha": "TONALÁ, CHIAPAS A 26 DE ENERO DE 2026"
+  },
+  "datos_generales": {
+    "docente": "ING. CARLOS ALBERTO JULIÁN SÁNCHEZ",
+    "temporalidad": "DEL 03 DE FEBRERO AL 13 DE FEBRERO DE 2026",
+    "semestre": "6°",
+    "uac": "SUBMÓDULO VIII: CONTROLADORES LÓGICOS PROGRAMABLES",
+    "grupo": "A",
+    "sesiones": "4"
+  },
+  "curricular": {
+    "progresion": "Integra dispositivos electrónicos simples por medio de Controladores Lógicos, utilizando técnicas de automatización de manera consciente, identificando su aplicación en el ámbito industrial[cite: 706].",
+    "categorias": [
+      "Automatización y Control",
+      "Electrónica de Potencia"
+    ],
+    "subcategorias": [
+      "Controladores Lógicos",
+      "Actuadores Industriales (Motores)"
+    ],
+    "aprendizaje_trayectoria": "Diseña con apoyo un sistema automatizado básico, haciendo uso de elementos de control y potencia, previniendo riesgos[cite: 709].",
+    "metas_aprendizaje": [
+      "Implementa circuitos de puente H (TB6612) para el control bidireccional de motores.",
+      "Gestiona fuentes de alimentación de alto rendimiento (Li-Po 2S) de forma segura."
+    ],
+    "contenidos": "Principios de Automatización: Entrada-Proceso-Salida. El Driver TB6612FNG (Control de Potencia). Seguridad en baterías de Polímero de Litio (Li-Po)."
+  },
+  "contexto": {
+    "problematica": "Los sistemas de control (como los PLCs o Microcontroladores) no pueden manejar altas corrientes directamente. Los alumnos deben aprender a interfazar la lógica de control (Arduino Nano) con la etapa de potencia (Motores) sin dañar los componentes."
+  },
+  "didactica": {
+    "preguntas_detonadoras": "¿Cómo controla un chip pequeño (5V) a un motor potente (7.4V)? ¿Qué es una señal PWM y cómo simula una salida analógica de un PLC?",
+    "ambientes": "Taller de Electrónica.",
+    "recursos": "Arduino Nano, Driver TB6612FNG, Baterías Li-Po 2S, Motores N20, Multímetro.",
+    "estrategias": "Aprendizaje Basado en Problemas, Simulación de procesos industriales.",
+    "situaciones": [
+      {
+        "fase": "APERTURA (Sesión 1)",
+        "descripcion": "Seguridad Industrial: Protocolo de manejo de baterías Li-Po (Riesgo de explosión y carga balanceada). Análisis del Driver TB6612: Identificación de pines de lógica (AIN1, AIN2) y potencia (VM, GND)."
+      },
+      {
+        "fase": "DESARROLLO (Sesión 2-3)",
+        "descripcion": "Cableado de Potencia: Soldadura de terminales en motores y conexión al Driver. Interfaz con el Controlador: Conexión del Arduino Nano al TB6612. Los alumnos crean una 'Tabla de Verdad' para controlar el giro (Horario/Antihorario)."
+      },
+      {
+        "fase": "CIERRE (Sesión 4)",
+        "descripcion": "Prueba de Actuadores: Programación de una rutina automática (Bucle): 'Avanzar 2 seg -> Parar -> Retroceder'. Verificación de voltajes con multímetro para asegurar que la lógica de 5V no se mezcla con la potencia de 7.4V."
+      }
+    ]
+  },
+  "evaluacion": {
+    "tecnica": "Demostración",
+    "instrumento": "Lista de Cotejo",
+    "transversalidad": "Física (Electricidad y Magnetismo), Seguridad Industrial.",
+    "evidencias": "Circuito de potencia ensamblado, Motores respondiendo a la lógica programada."
+  },
+  "firmas": {
+    "docente": "ING. CARLOS ALBERTO JULIÁN SÁNCHEZ",
+    "director": "DRA. ADRIANA VELAZQUEZ BARRIENTOS"
+  }
+}

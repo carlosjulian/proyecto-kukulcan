@@ -1,0 +1,93 @@
+{
+  "configuracion": {
+    "logos": {
+      "izquierda": "https://ihjaimesabines.edu.mx/wp-content/uploads/2021/06/logo_ih_3-300x106.png",
+      "derecha": "https://www.educacionchiapas.gob.mx/wp-content/uploads/2021/06/logo_se_26-1024x318.png"
+    },
+    "encabezado_texto": [
+      "SUBSECRETARIA DE EDUCACIÓN ESTATAL",
+      "DIRECCIÓN DE EDUCACIÓN BÁSICA",
+      "DEPARTAMENTO DE EDUCACIÓN PRIMARIA",
+      "JEFATURA DE SECTOR 008",
+      "SUPERVISORIA ESCOLAR 038"
+    ],
+    "lugar_fecha": "TONALÁ, CHIAPAS A 27 DE ENERO DE 2026"
+  },
+  "datos_generales": {
+    "zona_escolar": "038",
+    "sector": "008",
+    "fase": "4",
+    "grado": "4°",
+    "grupo": "B",
+    "nombre_proyecto": "Rover Explorador: Mi Primer Robot Móvil",
+    "metodologia": "Aprendizaje Basado en Indagación (STEAM)",
+    "temporalidad": "Del 03 al 13 de Febrero de 2026"
+  },
+  "contexto": {
+    "problematica": "Los alumnos poseen materiales electrónicos pero desconocen el alcance real de la robótica, limitando su visión a 'juguetes' y no como sistemas que integran sensores, actuadores y control para resolver tareas.",
+    "proposito": "Diseñar y construir un vehículo explorador utilizando motorreductores y LEDs, comprendiendo cómo la energía eléctrica se transforma en movimiento y luz para cumplir una misión de exploración."
+  },
+  "curricular": {
+    "campo_formativo": "SABERES Y PENSAMIENTO CIENTÍFICO / TECNOLOGÍA",
+    "contenido": "Herramientas, máquinas e instrumentos como extensión corporal.",
+    "pda": "Explora las posibilidades corporales y la delegación de funciones en herramientas y máquinas. / Identifica componentes robóticos (actuadores y energía) en un circuito de control.",
+    "ejes_articuladores": [
+      "Pensamiento Crítico",
+      "Artes y experiencias estéticas"
+    ]
+  },
+  "secuencia_didactica": [
+    {
+      "fase": "FASE 1: Introducción al tema (Contextualización)",
+      "actividades": [
+        "Detonante visual: Proyección de imágenes de los Rovers de Marte (Curiosity/Perseverance). Se plantea la problemática: 'El ser humano no puede ir a lugares peligrosos o lejanos, por lo que necesitamos máquinas que lleven sus propios ojos (LEDs) y piernas (Motores)'.",
+        "Anatomía del Robot: Comparación analógica. Batería = Corazón (bombea energía); Cables = Venas; Motor = Músculos; Switch = Cerebro básico (decide cuándo moverse)."
+      ]
+    },
+    {
+      "fase": "FASE 2: Diseño de investigación (Diagramas)",
+      "actividades": [
+        "Alfabetización técnica: Los alumnos dibujan en su cuaderno el 'Esquema Eléctrico' del circuito (Símbolos de Batería, Interruptor y Motor). Se explica la importancia de la 'Polaridad': ¿Qué pasa si conectamos los cables al revés? (El robot caminaría hacia atrás).",
+        "Ingeniería de Materiales: Análisis del papel cascarón. ¿Es lo suficientemente fuerte para cargar la batería de 9V? Se refuerza la estructura con soportes triangulares (escuadras) para mayor rigidez."
+      ]
+    },
+    {
+      "fase": "FASE 3: Organizar y estructurar las respuestas (Prototipado)",
+      "actividades": [
+        "Ensamblaje del Chasis: Pegado de los motorreductores TT alineados perfectamente. Los alumnos usan reglas para asegurar que el eje de simetría sea correcto, evitando que el robot gire involuntariamente.",
+        "Conexión del Circuito de Potencia: Empalme y aislamiento de cables (técnica de trenzado y cinta). Se conecta la fuente de energía al interruptor maestro, distribuyendo la corriente a los dos motores y al sistema de iluminación (LEDs)."
+      ]
+    },
+    {
+      "fase": "FASE 4: Presentación de los resultados (Pruebas de Campo)",
+      "actividades": [
+        "Validación experimental (Test de Torque): Se coloca el Rover en una superficie rugosa y luego en una lisa. Se observa cómo la tracción cambia y si el motor tiene la fuerza suficiente para mover el peso del chasis.",
+        "Simulación de Misión Nocturna: Se apagan las luces del aula. Los equipos activan sus prototipos y evalúan si la intensidad lumínica de los LEDs es suficiente para 'explorar' debajo de las mesas."
+      ]
+    },
+    {
+      "fase": "FASE 5: Metacognición",
+      "actividades": [
+        "Análisis de Fallas (Troubleshooting): ¿Por qué algunos robots caminaron chueco? (Diferencia de velocidad en motores o mala alineación). Se discute cómo la precisión en la construcción afecta el desempeño.",
+        "Cierre: Reflexión sobre la autonomía. 'Hoy creamos una máquina que se mueve por sí misma gracias a la energía almacenada química (batería) convertida en cinética (movimiento)'."
+      ]
+    }
+  ],
+  "cierre": {
+    "materiales": "Motorreductores TT amarillos, Baterías 9V y broches, LEDs, Resistencias 220ohm, Switch, Papel Cascarón, Ruedas.",
+    "evaluacion": {
+      "tecnica": "Análisis de desempeño",
+      "instrumento": "Rúbrica",
+      "indicadores": [
+        "Distingue entre un actuador (motor) y una fuente de energía.",
+        "Realiza conexiones eléctricas funcionales (el circuito cierra y abre).",
+        "Explica cómo el control (switch) afecta el comportamiento del robot."
+      ]
+    },
+    "observaciones": "Verificar la polaridad de los motores TT; si se conectan al revés, una rueda gira adelante y otra atrás."
+  },
+  "firmas": {
+    "docente": "ING. CARLOS ALBERTO JULIÁN SÁNCHEZ",
+    "director": "DR. MANUEL ALEXANDER DOMÍNGUEZ MORALES"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "configuracion": {
+    "logos": {
+      "izquierda": "https://ihjaimesabines.edu.mx/wp-content/uploads/2021/06/logo_ih_3-300x106.png",
+      "derecha": "https://www.educacionchiapas.gob.mx/wp-content/uploads/2021/06/logo_se_26-1024x318.png"
+    },
+    "encabezado_texto": [
+      "SUBSECRETARIA DE EDUCACIÓN ESTATAL",
+      "DIRECCIÓN DE EDUCACIÓN BÁSICA",
+      "DEPARTAMENTO DE EDUCACIÓN PRIMARIA",
+      "JEFATURA DE SECTOR 008",
+      "SUPERVISORIA ESCOLAR 038"
+    ],
+    "lugar_fecha": "TONALÁ, CHIAPAS A 27 DE ENERO DE 2026"
+  },
+  "datos_generales": {
+    "zona_escolar": "038",
+    "sector": "008",
+    "fase": "4",
+    "grado": "3°",
+    "grupo": "A",
+    "nombre_proyecto": "Simulador de Sismos: Fuerzas en Movimiento",
+    "metodologia": "Aprendizaje Basado en Indagación (STEAM)",
+    "temporalidad": "Del 03 al 13 de Febrero de 2026"
+  },
+  "contexto": {
+    "problematica": "El grupo muestra disposición al trabajo y conciencia de equipo, pero el nivel de ruido durante las actividades dificulta la concentración y el análisis profundo de los mecanismos físicos.",
+    "proposito": "Construir un simulador de sismos utilizando poleas y correas con WeDo 2.0 para comprender cómo se transmite la energía y la vibración, regulando el volumen de voz durante la práctica."
+  },
+  "curricular": {
+    "campo_formativo": "SABERES Y PENSAMIENTO CIENTÍFICO / TECNOLOGÍA",
+    "contenido": "Usos e implicaciones de la energía en los procesos técnicos.",
+    "pda": "Comprende la función de la energía en sistemas técnicos. / Identifica el funcionamiento de poleas y engranajes, gestionando la comunicación efectiva y el control del ruido.",
+    "ejes_articuladores": [
+      "Pensamiento Crítico",
+      "Vida Saludable (Salud auditiva)"
+    ]
+  },
+  "secuencia_didactica": [
+    {
+      "fase": "FASE 1: Introducción al tema (Contexto local)",
+      "actividades": [
+        "Activación de saberes previos: Diálogo sobre la sismicidad en Chiapas. ¿Por qué se mueven las casas? Se introduce el concepto de 'vibración' como energía en movimiento.",
+        "Establecimiento del 'Semáforo de Ruido': Se acuerda que para estudiar fenómenos físicos se requiere concentración. Se instala un indicador visual (Semáforo) en el pizarrón: Verde (trabajo), Amarillo (precaución), Rojo (silencio total por exceso de decibeles)."
+      ]
+    },
+    {
+      "fase": "FASE 2: Diseño de investigación (Mecanismos)",
+      "actividades": [
+        "Indagación técnica: ¿Engranaje o Polea? Se analiza por qué para este simulador usaremos poleas y correas (ligas) del kit WeDo 2.0. Hipótesis: La correa permite que la vibración sea flexible y protege al motor de atascos.",
+        "Planificación del montaje: Los equipos dibujan un boceto rápido de cómo será la 'casa' que pondrán a prueba (debe ser alta para notar el sismo)."
+      ]
+    },
+    {
+      "fase": "FASE 3: Organizar y estructurar las respuestas (Prototipado)",
+      "actividades": [
+        "Construcción de la Plataforma Sísmica: Ensamble de la base motorizada. Se pone énfasis en la correcta tensión de la correa; los alumnos experimentan qué pasa si la correa está muy floja (no transmite energía) o muy tensa (frena el motor).",
+        "Gestión de la comunicación: Los alumnos deben comunicarse mediante señas o voz baja cuando el Semáforo esté en Amarillo, practicando la autorregulación mientras construyen estructuras de prueba sobre la plataforma."
+      ]
+    },
+    {
+      "fase": "FASE 4: Presentación de los resultados (Experimentación)",
+      "actividades": [
+        "Programación de variables: Se diseñan algoritmos para variar la potencia del motor (representando la Escala Richter). Velocidad 2 = Sismo leve; Velocidad 10 = Terremoto intenso.",
+        "Pruebas de resistencia estructural: Cada equipo somete su 'edificio' LEGO a diferentes intensidades. Se registran datos: ¿A qué velocidad se derrumbó? ¿Qué parte falló primero (base o techo)?."
+      ]
+    },
+    {
+      "fase": "FASE 5: Metacognición",
+      "actividades": [
+        "Análisis científico: Conclusión grupal sobre la relación entre la frecuencia de vibración (velocidad del motor) y la estabilidad de las estructuras.",
+        "Autoevaluación de conducta: Los alumnos evalúan si respetaron el 'Semáforo de Ruido'. Se reflexiona sobre cómo el orden y el silencio ayudaron a observar mejor los detalles del experimento."
+      ]
+    }
+  ],
+  "cierre": {
+    "materiales": "Kits WeDo 2.0, Ligas (correas) de repuesto, Estructuras de prueba.",
+    "evaluacion": {
+      "tecnica": "Desempeño",
+      "instrumento": "Lista de cotejo",
+      "indicadores": [
+        "Identifica correctamente una polea y una correa en su modelo.",
+        "El simulador funciona y varía su velocidad mediante la programación.",
+        "Mantiene un volumen de voz adecuado durante el trabajo colaborativo."
+      ]
+    },
+    "observaciones": "Reforzar que la 'energía' no se crea, se transforma (de eléctrica en la tablet/hub a mecánica en el motor)."
+  },
+  "firmas": {
+    "docente": "ING. CARLOS ALBERTO JULIÁN SÁNCHEZ",
+    "director": "DR. MANUEL ALEXANDER DOMÍNGUEZ MORALES"
+  }
+}

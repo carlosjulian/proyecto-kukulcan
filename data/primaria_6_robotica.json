@@ -1,0 +1,93 @@
+{
+  "configuracion": {
+    "logos": {
+      "izquierda": "https://ihjaimesabines.edu.mx/wp-content/uploads/2021/06/logo_ih_3-300x106.png",
+      "derecha": "https://www.educacionchiapas.gob.mx/wp-content/uploads/2021/06/logo_se_26-1024x318.png"
+    },
+    "encabezado_texto": [
+      "SUBSECRETARIA DE EDUCACIÓN ESTATAL",
+      "DIRECCIÓN DE EDUCACIÓN BÁSICA",
+      "DEPARTAMENTO DE EDUCACIÓN PRIMARIA",
+      "JEFATURA DE SECTOR 008",
+      "SUPERVISORIA ESCOLAR 038"
+    ],
+    "lugar_fecha": "TONALÁ, CHIAPAS A 27 DE ENERO DE 2026"
+  },
+  "datos_generales": {
+    "zona_escolar": "038",
+    "sector": "008",
+    "fase": "5",
+    "grado": "6°",
+    "grupo": "A",
+    "nombre_proyecto": "Servicio Comunitario: La Barredora Motorizada",
+    "metodologia": "Aprendizaje Basado en Indagación (STEAM)",
+    "temporalidad": "Del 03 al 13 de Febrero de 2026"
+  },
+  "contexto": {
+    "problematica": "Los alumnos buscan aplicar sus conocimientos de construcción en problemas reales, pero carecen de ideas sobre cómo combinar mecanismos de engranajes para realizar tareas útiles como la limpieza.",
+    "proposito": "Construir una máquina barredora utilizando el kit LEGO 9686, aplicando trenes de engranajes para mover el vehículo y los cepillos simultáneamente con un solo motor."
+  },
+  "curricular": {
+    "campo_formativo": "SABERES Y PENSAMIENTO CIENTÍFICO / TECNOLOGÍA",
+    "contenido": "Procesos técnicos y sistemas tecnológicos.",
+    "pda": "Analiza sistemas técnicos artesanales, industriales y automatizados. / Experimenta con engranajes para optimizar la transmisión de movimiento en prototipos de servicio.",
+    "ejes_articuladores": [
+      "Vida Saludable",
+      "Pensamiento Crítico"
+    ]
+  },
+  "secuencia_didactica": [
+    {
+      "fase": "FASE 1: Introducción al tema (Problema Cívico)",
+      "actividades": [
+        "Contextualización Urbana: Observación de las necesidades de limpieza en grandes ciudades. Se plantea el reto de ingeniería: 'Diseñar un vehículo que al avanzar, active automáticamente un sistema de limpieza, usando una sola fuente de energía'.",
+        "Análisis del Kit 9686: Exploración de los componentes mecánicos avanzados. Diferenciación entre engranajes rectos (para velocidad/fuerza) y engranajes cónicos o 'bevel gears' (para cambiar la dirección del giro 90 grados)."
+      ]
+    },
+    {
+      "fase": "FASE 2: Diseño de investigación (Trenes de Engranajes)",
+      "actividades": [
+        "Cálculo de Relación de Transmisión: Los alumnos experimentan conectando un engranaje grande (conductor) a uno pequeño (conducido). Hipótesis: 'Para que los cepillos giren muy rápido y limpien bien, necesitamos multiplicar la velocidad, aunque perdamos un poco de fuerza'.",
+        "Planificación Modular: El equipo divide el trabajo en subsistemas: 1. Módulo de Tracción (ruedas), 2. Módulo de Limpieza (cepillos), 3. Módulo de Energía (batería/motor)."
+      ]
+    },
+    {
+      "fase": "FASE 3: Organizar y estructurar las respuestas (Ingeniería)",
+      "actividades": [
+        "Construcción del Chasis y Transmisión: Ensamblaje del bloque motor. El reto principal es conectar el eje de las ruedas con el eje vertical de los cepillos usando los engranajes cónicos (Bevel Gears).",
+        "Gestión de Eficiencia: Verificación de que no exista fricción excesiva entre las vigas y los ejes. Los alumnos giran manualmente el mecanismo para asegurar que se mueva suavemente antes de conectar el motor."
+      ]
+    },
+    {
+      "fase": "FASE 4: Presentación de los resultados (Evaluación de desempeño)",
+      "actividades": [
+        "Prueba de Eficiencia de Limpieza: Se esparcen residuos controlados (confeti o bolitas de papel) en una pista delimitada. Se mide cuánto material logra recolectar la máquina en una sola pasada.",
+        "Análisis de Variables: ¿Qué sucede si el vehículo avanza muy rápido? ¿Le da tiempo a los cepillos de recoger la basura? Los alumnos proponen ajustes en la velocidad del motor."
+      ]
+    },
+    {
+      "fase": "FASE 5: Metacognición",
+      "actividades": [
+        "Sistematización del Conocimiento: Los alumnos explican cómo lograron transmitir el movimiento horizontal de las ruedas a un movimiento rotatorio vertical de los cepillos.",
+        "Evaluación del Diseño: Discusión sobre la importancia del mantenimiento urbano y cómo la tecnología puede resolver problemas de salud pública (higiene) de manera eficiente."
+      ]
+    }
+  ],
+  "cierre": {
+    "materiales": "Kit LEGO Education 9686 (Simple & Powered Machines), Papel para simular basura.",
+    "evaluacion": {
+      "tecnica": "Demostración práctica",
+      "instrumento": "Rúbrica",
+      "indicadores": [
+        "Utiliza correctamente los engranajes para transmitir movimiento.",
+        "Explica la relación entre el motor y el movimiento de los cepillos.",
+        "Trabaja colaborativamente en el ensamblaje del modelo complejo."
+      ]
+    },
+    "observaciones": "Asegurar que las baterías del bloque LEGO estén cargadas, ya que este modelo consume bastante energía al mover ruedas y cepillos simultáneamente."
+  },
+  "firmas": {
+    "docente": "ING. CARLOS ALBERTO JULIÁN SÁNCHEZ",
+    "director": "DR. MANUEL ALEXANDER DOMÍNGUEZ MORALES"
+  }
+}

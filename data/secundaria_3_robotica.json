@@ -1,0 +1,96 @@
+{
+  "configuracion": {
+    "logos": {
+      "izquierda": "https://ihjaimesabines.edu.mx/wp-content/uploads/2021/06/logo_ih_3-300x106.png",
+      "derecha": "https://www.educacionchiapas.gob.mx/wp-content/uploads/2021/06/logo_se_26-1024x318.png"
+    },
+    "encabezado_texto": [
+      "SUBSECRETARÍA DE EDUCACIÓN ESTATAL",
+      "DIRECCIÓN DE EDUCACIÓN BÁSICA",
+      "DEPARTAMENTO DE EDUCACIÓN SECUNDARIA",
+      "SUPERVISORIA ESCOLAR 011",
+      "“INSTITUTO HISPANO JAIME SABINES”"
+    ],
+    "lugar_fecha": "TONALÁ, CHIAPAS A 26 DE ENERO DE 2026"
+  },
+  "datos_generales": {
+    "zona_escolar": "011",
+    "sector": "01",
+    "fase": "6",
+    "grado": "3°",
+    "grupo": "A",
+    "nombre_proyecto": "Hogar Inteligente: Domótica Aplicada (Etapa de Integración)",
+    "metodologia": "Aprendizaje Basado en Indagación (STEAM)",
+    "escenario": "Laboratorio de Robótica",
+    "organizacion": "Equipos de 4 integrantes",
+    "productos": "Diagrama de conexiones e instalación de sensores en maqueta.",
+    "temporalidad": "Del 03 al 13 de Febrero de 2026"
+  },
+  "contexto": {
+    "problematica": "Aunque las estructuras de las casas están terminadas, los alumnos enfrentan el reto de integrar la lógica de control. Se requiere pasar de la construcción física a la 'inteligencia' del sistema (sensores y programación).",
+    "proposito": "Implementar el circuito de control domótico en las maquetas existentes, instalando sensores (Gas, Movimiento, Temperatura) y definiendo la lógica de programación para su funcionamiento autónomo."
+  },
+  "curricular": {
+    "campo_formativo": "DE LO HUMANO Y LO COMUNITARIO / TECNOLOGÍA",
+    "contenido": "Evaluación de sistemas tecnológicos.",
+    "pda": "Implementa, da seguimiento y evalúa las propuestas conforme a los criterios y condiciones establecidas en un plan para satisfacer las necesidades o intereses identificados. [cite: 66]",
+    "ejes_articuladores": [
+      "Vida Saludable (Seguridad en el hogar)",
+      "Pensamiento Crítico"
+    ]
+  },
+  "secuencia_didactica": [
+    {
+      "fase": "FASE 1: Introducción al tema (Sesión 1 - Diagnóstico)",
+      "actividades": [
+        "Auditoría de Maquetas: Revisión del estado actual de las construcciones. ¿Dónde pondremos los sensores para que sean efectivos? (Ej. Sensor de gas cerca de la cocina, PIR en la entrada).",
+        "Teoría de Sensores Específicos: Repaso técnico del MQ-2 (Gas/Humo), PIR (Movimiento) y DHT11 (Temperatura). Diferencia entre señal Analógica (A0) y Digital (D0)."
+      ]
+    },
+    {
+      "fase": "FASE 2: Diseño de investigación (Sesión 1 - Lógica)",
+      "actividades": [
+        "Diagrama de Flujo del Hogar: Los alumnos dibujan la lógica de automatización. Ejemplo: 'SI sensor PIR detecta movimiento Y es de noche -> ENTONCES encender foco del patio'.",
+        "Esquema de Alimentación: Cálculo de consumo. ¿Puede el Arduino alimentar todos los sensores y relés o necesitamos una fuente externa de 5V?"
+      ]
+    },
+    {
+      "fase": "FASE 3: Organizar y estructurar (Sesión 2 - Instalación)",
+      "actividades": [
+        "Cableado Oculto: Instalación física de los sensores en la maqueta. Los alumnos deben rutear los cables (jumpers) para que no se vean, manteniendo la estética de la casa.",
+        "Conexión de Actuadores: Conexión de los módulos Relé o LEDs que simularán los focos y ventiladores. Verificación de polaridad y aislamiento."
+      ]
+    },
+    {
+      "fase": "FASE 4: Presentación de resultados (Sesión 2 - Test de Hardware)",
+      "actividades": [
+        "Prueba Unitaria de Sensores: Cargar códigos de prueba simples ('Sensor Test') para verificar que el Arduino está leyendo valores (ej. acercar un encendedor al MQ-2 y ver si cambia el valor en el Monitor Serial).",
+        "Validación de Instalación: Confirmar que los sensores están fijos y bien ubicados (no apuntando a una pared ciega en el caso del PIR)."
+      ]
+    },
+    {
+      "fase": "FASE 5: Metacognición (Reflexión de Avance)",
+      "actividades": [
+        "Evaluación de Progreso: ¿Logramos conectar todo sin hacer un 'nido de pájaros' con los cables? ¿Los sensores responden?",
+        "Planificación Final: Definir qué falta para la programación final (calibración de umbrales) en las próximas sesiones."
+      ]
+    }
+  ],
+  "cierre": {
+    "materiales": "Maqueta de casa (existente), Arduino Mega/Uno, Sensores (MQ-2, PIR, DHT11), Relés, Servomotores (puertas), Cables.",
+    "evaluacion": {
+      "tecnica": "Revisión de avance de proyecto",
+      "instrumento": "Lista de cotejo",
+      "indicadores": [
+        "Ubica los sensores en lugares estratégicos y lógicos dentro de la maqueta.",
+        "Realiza un diagrama de flujo coherente con la automatización deseada.",
+        "Verifica el funcionamiento individual de cada sensor mediante el Monitor Serial."
+      ]
+    },
+    "observaciones": "Es crucial etiquetar los cables (Sensor Cocina, Luz Sala) antes de conectarlos al Arduino para evitar confusiones al programar."
+  },
+  "firmas": {
+    "docente": "ING. CARLOS ALBERTO JULIÁN SÁNCHEZ",
+    "director": "DRA. ADRIANA VELAZQUEZ BARRIENTOS"
+  }
+}

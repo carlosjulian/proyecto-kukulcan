@@ -1,0 +1,96 @@
+{
+  "configuracion": {
+    "logos": {
+      "izquierda": "https://ihjaimesabines.edu.mx/wp-content/uploads/2021/06/logo_ih_3-300x106.png",
+      "derecha": "https://www.educacionchiapas.gob.mx/wp-content/uploads/2021/06/logo_se_26-1024x318.png"
+    },
+    "encabezado_texto": [
+      "SUBSECRETARÍA DE EDUCACIÓN ESTATAL",
+      "DIRECCIÓN DE EDUCACIÓN BÁSICA",
+      "DEPARTAMENTO DE EDUCACIÓN SECUNDARIA",
+      "SUPERVISORIA ESCOLAR 011",
+      "“INSTITUTO HISPANO JAIME SABINES”"
+    ],
+    "lugar_fecha": "TONALÁ, CHIAPAS A 26 DE ENERO DE 2026"
+  },
+  "datos_generales": {
+    "zona_escolar": "011",
+    "sector": "01",
+    "fase": "6",
+    "grado": "2°",
+    "grupo": "A",
+    "nombre_proyecto": "Robot Laberinto: Control Bluetooth (Etapa 1)",
+    "metodologia": "Aprendizaje Basado en Indagación (STEAM)",
+    "escenario": "Laboratorio de Robótica",
+    "organizacion": "Equipos de 4 integrantes",
+    "productos": "Configuración del módulo HC-05 y Chasis ensamblado.",
+    "temporalidad": "Del 03 al 13 de Febrero de 2026"
+  },
+  "contexto": {
+    "problematica": "Los alumnos necesitan desarrollar habilidades de control remoto para la navegación en entornos complejos (laberintos), comprendiendo los protocolos de comunicación inalámbrica.",
+    "proposito": "Iniciar el ensamblaje de un robot móvil controlado vía Bluetooth, configurando el módulo de comunicación y diseñando un chasis compacto capaz de realizar giros cerrados."
+  },
+  "curricular": {
+    "campo_formativo": "DE LO HUMANO Y LO COMUNITARIO / TECNOLOGÍA",
+    "contenido": "Herramientas, máquinas e instrumentos y formas de organización.",
+    "pda": "Analiza las herramientas, máquinas, instrumentos y formas de organización como una extensión de las posibilidades corporales para solucionar problemas en diversos contextos. [cite: 64]",
+    "ejes_articuladores": [
+      "Pensamiento Crítico",
+      "Apropiación de las culturas a través de la lectura y escritura (Código)"
+    ]
+  },
+  "secuencia_didactica": [
+    {
+      "fase": "FASE 1: Introducción al tema (Sesión 1 - Protocolos)",
+      "actividades": [
+        "Teoría de Comunicación Serial: Explicación de los pines TX (Transmisión) y RX (Recepción). ¿Cómo habla el celular con el Arduino? Introducción al protocolo UART.",
+        "Análisis del Módulo Bluetooth: Diferenciación entre modo 'Maestro' y 'Esclavo' (HC-05 vs HC-06). Para este proyecto usaremos modo Esclavo para recibir órdenes del celular."
+      ]
+    },
+    {
+      "fase": "FASE 2: Diseño de investigación (Sesión 1 - App y Lógica)",
+      "actividades": [
+        "Interfaz de Control: Exploración de aplicaciones genéricas ('Arduino Bluetooth Controller') o introducción básica a MIT App Inventor para diseñar botones de dirección (Arriba, Abajo, Izq, Der).",
+        "Mapeo de Caracteres: Definición de la tabla de verdad: Si recibo 'F' -> Avanzar; Si recibo 'B' -> Retroceder. Los alumnos escriben esta lógica en su cuaderno."
+      ]
+    },
+    {
+      "fase": "FASE 3: Organizar y estructurar (Sesión 2 - Hardware)",
+      "actividades": [
+        "Geometría del Laberinto: Diseño del chasis. A diferencia del seguidor de línea, este robot debe ser corto y ancho para girar sobre su propio eje sin atorarse en las paredes del laberinto.",
+        "Conexión de Prueba Bluetooth: En protoboard (sin armar el robot aún), conectar el HC-05 al Arduino y probar encender un LED desde el celular. Esto valida que la comunicación funciona antes de montar todo."
+      ]
+    },
+    {
+      "fase": "FASE 4: Presentación de resultados (Sesión 2 - Avance)",
+      "actividades": [
+        "Demostración de Enlace: Cada equipo debe mostrar al docente que su módulo Bluetooth parpadea correctamente (modo emparejamiento) y se queda fijo al conectar el celular.",
+        "Montaje de Motores: Fijación de motores al chasis diseñado, cuidando que las ruedas queden libres para rotar."
+      ]
+    },
+    {
+      "fase": "FASE 5: Metacognición (Reflexión)",
+      "actividades": [
+        "Diagnóstico de Conectividad: ¿Tuvieron problemas para emparejar? (Clave 1234 o 0000). Reflexión sobre la importancia de la velocidad de baudios (9600 baudios).",
+        "Siguientes pasos: Preparación para la programación de los motores en la siguiente etapa."
+      ]
+    }
+  ],
+  "cierre": {
+    "materiales": "Arduino UNO, Módulo Bluetooth HC-05/06, Celular Android, Motores, Chasis, LEDs de prueba.",
+    "evaluacion": {
+      "tecnica": "Prueba de funcionamiento parcial",
+      "instrumento": "Lista de cotejo",
+      "indicadores": [
+        "Logra vincular el dispositivo móvil con el módulo Bluetooth.",
+        "Explica la función de los pines TX y RX (cruzados: TX con RX).",
+        "El diseño del chasis es adecuado para la movilidad en espacios reducidos."
+      ]
+    },
+    "observaciones": "Recordar desconectar los pines TX/RX del Arduino al momento de cargar el código desde la computadora, ya que comparten el puerto serial."
+  },
+  "firmas": {
+    "docente": "ING. CARLOS ALBERTO JULIÁN SÁNCHEZ",
+    "director": "DRA. ADRIANA VELAZQUEZ BARRIENTOS"
+  }
+}

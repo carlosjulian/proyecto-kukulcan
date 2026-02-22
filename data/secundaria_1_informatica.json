@@ -1,0 +1,102 @@
+{
+  "configuracion": {
+    "logos": {
+      "izquierda": "https://ihjaimesabines.edu.mx/wp-content/uploads/2021/06/logo_ih_3-300x106.png",
+      "derecha": "https://www.educacionchiapas.gob.mx/wp-content/uploads/2021/06/logo_se_26-1024x318.png"
+    },
+    "encabezado_texto": [
+      "SUBSECRETARÍA DE EDUCACIÓN ESTATAL",
+      "DIRECCIÓN DE EDUCACIÓN BÁSICA",
+      "DEPARTAMENTO DE EDUCACIÓN SECUNDARIA",
+      "SUPERVISORIA ESCOLAR 011",
+      "“INSTITUTO HISPANO JAIME SABINES”"
+    ],
+    "lugar_fecha": "TONALÁ, CHIAPAS A 26 DE ENERO DE 2026"
+  },
+  "datos_generales": {
+    "zona_escolar": "011",
+    "sector": "01",
+    "fase": "6",
+    "grado": "1°",
+    "grupo": "A",
+    "nombre_proyecto": "Data Detective: La Verdad Oculta",
+    "metodologia": "Aprendizaje Basado en Problemas (ABP)",
+    "escenario": "Laboratorio de Cómputo",
+    "organizacion": "Individual / Parejas",
+    "productos": "Hoja de cálculo automatizada con gráficas y análisis lógico.",
+    "temporalidad": "Del 03 al 13 de Febrero de 2026"
+  },
+  "contexto": {
+    "problematica": "Los estudiantes recolectan información pero carecen de herramientas para procesarla. Al enfrentarse a listados grandes (calificaciones, ventas), no saben identificar patrones, promedios o condiciones específicas (aprobados/reprobados) de manera automatizada.",
+    "proposito": "Diseñar una hoja de cálculo inteligente que procese datos brutos utilizando fórmulas matemáticas, funciones lógicas (SI, CONTAR.SI) y gráficos para facilitar la toma de decisiones basada en evidencia."
+  },
+  "curricular": {
+    "campo_formativo": "DE LO HUMANO Y LO COMUNITARIO / TECNOLOGÍA",
+    "contenido": "Comunicación y representación técnica (Procesamiento de información).",
+    "pda": "Explora la importancia del lenguaje técnico y el uso de herramientas digitales para proponer formas de representación y comunicar sus ideas a través de modelos visuales (gráficas).",
+    "ejes_articuladores": [
+      "Pensamiento Crítico",
+      "Apropiación de las culturas a través de la lectura y escritura (Alfabetización de datos)"
+    ]
+  },
+  "secuencia_didactica": [
+    {
+      "fase": "MOMENTO 1: Presentemos",
+      "actividades": [
+        "Detonante Cognitivo: Proyectar una tabla gigante llena de números sin formato. Preguntar: '¿Quién reprobó? ¿Cuál fue el producto más vendido?'. Cronometrar cuánto tardan en responder.",
+        "Reflexión: 'El cerebro humano es malo leyendo tablas gigantes, pero es excelente leyendo imágenes. Necesitamos traducir números a imágenes (Gráficas) y automatizar las respuestas (Funciones)'."
+      ]
+    },
+    {
+      "fase": "MOMENTO 2: Recolectemos",
+      "actividades": [
+        "Recuperación de Saberes: Repaso rápido de operadores básicos (+, -, *, /) y estructura de una función (=NOMBRE).",
+        "Investigación de Herramientas: ¿Para qué sirve la función =SI? Analogía de la vida real: 'SI llueve, ENTONCES llevo paraguas, SI NO, llevo lentes de sol'."
+      ]
+    },
+    {
+      "fase": "MOMENTO 3: Formulemos el problema",
+      "actividades": [
+        "Planteamiento del Caso: 'Somos analistas de la escuela. Tenemos las calificaciones de 50 alumnos. El Director quiere saber rápido: 1. El promedio del grupo. 2. Cuántos reprobaron. 3. Una gráfica de desempeño'.",
+        "Definición de Metas: Crear una hoja que, al cambiar una calificación, actualice todo automáticamente."
+      ]
+    },
+    {
+      "fase": "MOMENTO 4: Organicemos la experiencia",
+      "actividades": [
+        "Ruta de Trabajo: 1. Captura y formato de tabla. 2. Fórmulas aritméticas (Promedio). 3. Lógica Condicional (SI para estatus Aprobado/Reprobado). 4. Estadística (CONTAR.SI para totales). 5. Visualización (Gráficas)."
+      ]
+    },
+    {
+      "fase": "MOMENTO 5: Vivamos la experiencia",
+      "actividades": [
+        "Desarrollo Técnico: Aplicación de la función `=PROMEDIO(rango)`. Implementación del Reto Lógico: `=SI(celda>=6, \"APROBADO\", \"REPROBADO\")`. Uso de Formato Condicional (Rojo para reprobados) para alerta visual.",
+        "Análisis Gráfico: Inserción de Gráficos de Columnas y Pastel. Personalización de etiquetas de datos y títulos para que la gráfica 'hable por sí sola'."
+      ]
+    },
+    {
+      "fase": "MOMENTO 6: Resultados y análisis",
+      "actividades": [
+        "Simulación de Escenarios: El docente cambia las calificaciones al azar. Los alumnos verifican si sus gráficas y letreros de 'Reprobado' cambian solos.",
+        "Conclusión: La hoja de cálculo no es solo una calculadora, es un sistema de información que nos ayuda a pensar."
+      ]
+    }
+  ],
+  "cierre": {
+    "materiales": "Computadoras con Excel, Cañón, Archivo base de datos (CSV o capturado).",
+    "evaluacion": {
+      "tecnica": "Análisis de Producto Digital",
+      "instrumento": "Lista de Cotejo",
+      "indicadores": [
+        "Utiliza correctamente la función lógica =SI para determinar estatus.",
+        "Aplica =CONTAR.SI para obtener resúmenes estadísticos.",
+        "Genera gráficos pertinentes que facilitan la interpretación de los datos."
+      ]
+    },
+    "observaciones": "Verificar que los alumnos comprendan la sintaxis de la coma o punto y coma (dependiendo de la configuración regional de la PC) en las fórmulas."
+  },
+  "firmas": {
+    "docente": "ING. CARLOS ALBERTO JULIÁN SÁNCHEZ",
+    "director": "DRA. ADRIANA VELAZQUEZ BARRIENTOS"
+  }
+}

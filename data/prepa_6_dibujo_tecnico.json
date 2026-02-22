@@ -1,0 +1,73 @@
+{
+  "configuracion": {
+    "logos": {
+      "izquierda": "https://ihjaimesabines.edu.mx/wp-content/uploads/2021/06/logo_ih_3-300x106.png",
+      "derecha": "https://www.educacionchiapas.gob.mx/wp-content/uploads/2021/06/logo_se_26-1024x318.png"
+    },
+    "encabezado_texto": [
+      "SUBSECRETARÍA DE EDUCACIÓN ESTATAL",
+      "DIRECCIÓN DE EDUCACIÓN MEDIA SUPERIOR",
+      "“INSTITUTO HISPANO JAIME SABINES”"
+    ],
+    "supervisoria": "NIVEL PREPARATORIA",
+    "lugar_fecha": "TONALÁ, CHIAPAS A 26 DE ENERO DE 2026"
+  },
+  "datos_generales": {
+    "docente": "ING. CARLOS ALBERTO JULIÁN SÁNCHEZ",
+    "temporalidad": "DEL 03 DE FEBRERO AL 13 DE FEBRERO DE 2026",
+    "semestre": "6°",
+    "uac": "DIBUJO TÉCNICO II",
+    "grupo": "A",
+    "sesiones": "4"
+  },
+  "curricular": {
+    "progresion": "1. Identifica la construcción gráfica de trazos isométricos, por medio de modelos geométricos del dibujo técnico, aplicando procesos de razonamiento para fortalecer el dibujo de líneas isométricas y formas curvas dentro de representaciones tridimensionales.",
+    "categorias": [
+      "Procedural",
+      "Procesos de Razonamiento"
+    ],
+    "subcategorias": [
+      "Elementos Geométricos",
+      "Capacidad para observar y conjeturar"
+    ],
+    "aprendizaje_trayectoria": "Representa gráficamente objetos en el plano, utilizando modelos para construir proyecciones ortogonales y perspectivas que permitan la representación del espacio bidimensional y tridimensional.",
+    "metas_aprendizaje": [
+      "C1M1. Realiza representaciones geométricas de diversos objetos a mano alzada y utilizando distintos instrumentos de dibujo técnico.",
+      "C2M1. Interpreta la representación gráfica de elementos geométricos y cuerpos geométricos utilizando el trazo de líneas y sistemas de proporcionalidad."
+    ],
+    "contenidos": "Fundamentos de la Proyección Isométrica (30°). Uso de instrumentos de precisión (Regla T, Escuadras, Compás). Normalización de líneas y rotulación. Representación de volúmenes técnicos."
+  },
+  "contexto": {
+    "problematica": "Los alumnos carecen de precisión en el manejo de instrumentos manuales y presentan dificultades para visualizar espacialmente objetos tridimensionales (como componentes electrónicos) al intentar representarlos en un plano 2D."
+  },
+  "didactica": {
+    "preguntas_detonadoras": "¿Cómo podemos dibujar un objeto 3D en una hoja de papel plana sin que se deforme? ¿Por qué es crucial la precisión milimétrica en un plano de ingeniería?",
+    "ambientes": "Taller de Dibujo (Restiradores).",
+    "recursos": "Papel Bond A2, Regla T, Juego de Escuadras, Escalímetro, Lápices (HB, 2H, 4H), Componentes electrónicos físicos (para modelo).",
+    "estrategias": "Aprendizaje Basado en Problemas (ABP), Práctica de Taller Guiada.",
+    "situaciones": [
+      {
+        "fase": "APERTURA (Sesión 1)",
+        "descripcion": "Higiene y Fijación: Protocolo de limpieza de instrumentos y fijación del papel A2 en el restirador. Teoría Isométrica: Explicación de los ejes X, Y, Z a 120° usando la escuadra de 30° (Cartabón). Análisis visual de un Cubo."
+      },
+      {
+        "fase": "DESARROLLO (Sesión 2-3)",
+        "descripcion": "Lámina 1 'Volúmenes Isométricos': Trazado de la retícula base con lápiz 4H (línea guía). Construcción de cubos y prismas. Reto Transversal: Dibujar un Circuito Integrado (Chip) en isométrico, respetando sus proporciones reales."
+      },
+      {
+        "fase": "CIERRE (Sesión 4)",
+        "descripcion": "Calidad de Línea y Rotulación: Entintado o reafirmado con lápiz HB de los contornos visibles y 2H para líneas ocultas. Llenado del cuadro de datos con caligrafía técnica normalizada."
+      }
+    ]
+  },
+  "evaluacion": {
+    "tecnica": "Análisis de Desempeño (Lámina)",
+    "instrumento": "Rúbrica de Calidad",
+    "transversalidad": "Electrónica (Identificación de formas de componentes), Matemáticas (Geometría del espacio).",
+    "evidencias": "Lámina A2 con ejercicios isométricos y representación de componente electrónico."
+  },
+  "firmas": {
+    "docente": "ING. CARLOS ALBERTO JULIÁN SÁNCHEZ",
+    "director": "DRA. ADRIANA VELAZQUEZ BARRIENTOS"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "configuracion": {
+    "logos": {
+      "izquierda": "https://ihjaimesabines.edu.mx/wp-content/uploads/2021/06/logo_ih_3-300x106.png",
+      "derecha": "https://www.educacionchiapas.gob.mx/wp-content/uploads/2021/06/logo_se_26-1024x318.png"
+    },
+    "encabezado_texto": [
+      "SUBSECRETARIA DE EDUCACIÓN ESTATAL",
+      "DIRECCIÓN DE EDUCACIÓN BÁSICA",
+      "DEPARTAMENTO DE EDUCACIÓN PRIMARIA",
+      "JEFATURA DE SECTOR 008",
+      "SUPERVISORIA ESCOLAR 038"
+    ],
+    "lugar_fecha": "TONALÁ, CHIAPAS A 27 DE ENERO DE 2026"
+  },
+  "datos_generales": {
+    "zona_escolar": "038",
+    "sector": "008",
+    "fase": "5",
+    "grado": "5°",
+    "grupo": "A",
+    "nombre_proyecto": "Fábrica Inteligente: La Banda Transportadora",
+    "metodologia": "Aprendizaje Basado en Indagación (STEAM)",
+    "temporalidad": "Del 03 al 13 de Febrero de 2026"
+  },
+  "contexto": {
+    "problematica": "Los alumnos tienen dificultad para visualizar aplicaciones prácticas de la robótica más allá del entretenimiento, desconociendo cómo se utilizan sensores y actuadores en la industria para mover productos.",
+    "proposito": "Construir una banda transportadora motorizada utilizando papel cascarón y motorreductores, simulando un proceso industrial de transporte de materiales."
+  },
+  "curricular": {
+    "campo_formativo": "SABERES Y PENSAMIENTO CIENTÍFICO / TECNOLOGÍA",
+    "contenido": "Herramientas, máquinas e instrumentos y formas de organización.",
+    "pda": "Analiza máquinas e instrumentos para solucionar problemas en diversos contextos. / Diseña prototipos que transforman movimiento rotativo en lineal para automatizar tareas.",
+    "ejes_articuladores": [
+      "Pensamiento Crítico",
+      "Apropiación de las culturas a través de la lectura y escritura"
+    ]
+  },
+  "secuencia_didactica": [
+    {
+      "fase": "FASE 1: Introducción al tema (Contexto Industrial)",
+      "actividades": [
+        "Vinculación con la realidad productiva: Análisis de videos sobre fábricas de alimentos (embotelladoras). Se discute la problemática: 'Mover miles de productos a mano es lento y cansado. ¿Cómo lo hacen las máquinas sin detenerse?'.",
+        "Concepto Físico: Fricción y Tracción. Se explica que la banda (cinta) se mueve porque los rodillos la 'jalan' gracias al rozamiento. Si la banda está muy floja, patina; si está muy tensa, el motor se quema."
+      ]
+    },
+    {
+      "fase": "FASE 2: Diseño de investigación (Mecanismos)",
+      "actividades": [
+        "Ingeniería del Movimiento: ¿Cómo transformamos el giro del motor (rotativo) en un viaje recto (lineal)? Introducción al sistema de Rodillos Motrices y Rodillos Locos (fijos).",
+        "Selección de materiales: Evaluación táctil de diferentes telas o papeles para la banda. Los alumnos predicen cuál tendrá mejor agarre con los ejes de madera."
+      ]
+    },
+    {
+      "fase": "FASE 3: Organizar y estructurar las respuestas (Construcción)",
+      "actividades": [
+        "Montaje de la Estructura de Soporte: Construcción de los bastidores laterales en papel cascarón. Se perforan los orificios para los ejes cuidando el paralelismo absoluto (si no son paralelos, la banda se sale).",
+        "Instalación del Sistema de Potencia: Acople del Motorreductor TT al eje principal. Los alumnos deben asegurar la transmisión de fuerza utilizando silicón o coples improvisados, verificando que no haya 'juego' mecánico."
+      ]
+    },
+    {
+      "fase": "FASE 4: Presentación de los resultados (Simulación)",
+      "actividades": [
+        "Prueba de Carga Industrial: Se enciende el sistema y se colocan objetos de diferentes pesos (gomas, sacapuntas, monedas). Se observa si la velocidad disminuye con el peso (relación Potencia-Carga).",
+        "Optimización del Proceso: Los equipos ajustan la tensión de la banda o la alineación de los rodillos en tiempo real para evitar atascos, simulando un equipo de mantenimiento industrial."
+      ]
+    },
+    {
+      "fase": "FASE 5: Metacognición",
+      "actividades": [
+        "Debate Tecnológico: ¿Qué pasaría si agregamos un sensor al final de la banda? (Introducción a la automatización de lazo cerrado).",
+        "Conclusión Sistémica: Reconocimiento de que una fábrica es un conjunto de máquinas simples trabajando sincronizadas para facilitar la vida humana."
+      ]
+    }
+  ],
+  "cierre": {
+    "materiales": "Motorreductores TT, Batería 9V, Switch, Papel Cascarón, Tela o Lona (para la banda), Palos de madera (ejes), Silicón.",
+    "evaluacion": {
+      "tecnica": "Proyecto tecnológico",
+      "instrumento": "Lista de cotejo",
+      "indicadores": [
+        "Construye una estructura estable capaz de soportar el movimiento.",
+        "Logra la transmisión de movimiento del motor a la banda.",
+        "Identifica la utilidad de la automatización en procesos productivos."
+      ]
+    },
+    "observaciones": "La tensión de la banda es clave: si está muy floja, el motor gira pero la banda no; si está muy apretada, el motor se frena."
+  },
+  "firmas": {
+    "docente": "ING. CARLOS ALBERTO JULIÁN SÁNCHEZ",
+    "director": "DR. MANUEL ALEXANDER DOMÍNGUEZ MORALES"
+  }
+}

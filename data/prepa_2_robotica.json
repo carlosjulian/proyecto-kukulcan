@@ -1,0 +1,73 @@
+{
+  "configuracion": {
+    "logos": {
+      "izquierda": "https://ihjaimesabines.edu.mx/wp-content/uploads/2021/06/logo_ih_3-300x106.png",
+      "derecha": "https://www.educacionchiapas.gob.mx/wp-content/uploads/2021/06/logo_se_26-1024x318.png"
+    },
+    "encabezado_texto": [
+      "SUBSECRETARÍA DE EDUCACIÓN ESTATAL",
+      "DIRECCIÓN DE EDUCACIÓN MEDIA SUPERIOR",
+      "“INSTITUTO HISPANO JAIME SABINES”"
+    ],
+    "supervisoria": "NIVEL PREPARATORIA",
+    "lugar_fecha": "TONALÁ, CHIAPAS A 26 DE ENERO DE 2026"
+  },
+  "datos_generales": {
+    "docente": "ING. CARLOS ALBERTO JULIÁN SÁNCHEZ",
+    "temporalidad": "DEL 03 DE FEBRERO AL 13 DE FEBRERO DE 2026",
+    "semestre": "2°",
+    "uac": "ROBÓTICA (EXTRACURRICULAR)",
+    "grupo": "A",
+    "sesiones": "4"
+  },
+  "curricular": {
+    "progresion": "N/A (Taller Práctico): Introducción a la Mecánica Robótica y reconocimiento del Kit LEGO Mindstorms EV3.",
+    "categorias": [
+      "Pensamiento Algorítmico",
+      "Creatividad Digital"
+    ],
+    "subcategorias": [
+      "Pensamiento Computacional",
+      "Desarrollo Tecnológico"
+    ],
+    "aprendizaje_trayectoria": "Desarrolla prototipos robóticos funcionales aplicando principios de mecánica y electrónica para resolver retos motrices.",
+    "metas_aprendizaje": [
+      "Identifica los componentes electrónicos (Brick, Servomotores) y mecánicos (Vigas, Conectores) del sistema EV3.",
+      "Construye estructuras rígidas capaces de soportar el torque de los motores."
+    ],
+    "contenidos": "Inventario del Kit EV3. Tipos de piezas: Vigas, Ejes, Cojinetes, Engranajes. El Brick Inteligente (Cerebro)."
+  },
+  "contexto": {
+    "problematica": "Los alumnos inician sin conocer las piezas específicas del Kit EV3. Suelen confundir vigas con ejes o forzar conectores, poniendo en riesgo el material. Necesitan familiarización táctil antes de construir el lanzador."
+  },
+  "didactica": {
+    "preguntas_detonadoras": "¿Qué diferencia hay entre un motor grande y uno mediano? ¿Cómo unimos dos vigas para que no se rompan?",
+    "ambientes": "Laboratorio de Robótica (Mesas de trabajo).",
+    "recursos": "Kits LEGO Mindstorms EV3 Education (45544), Baterías cargadas.",
+    "estrategias": "Aprendizaje Basado en Indagación (Hands-on), Trabajo en Equipo.",
+    "situaciones": [
+      {
+        "fase": "APERTURA (Sesión 1)",
+        "descripcion": "Reconocimiento de Material: Apertura de cajas y clasificación de piezas. Normas de seguridad: 'No forzar piezas, cuidar los cables'. Encendido del Brick EV3 y navegación por sus menús."
+      },
+      {
+        "fase": "DESARROLLO (Sesión 2-3)",
+        "descripcion": "Reto Estructural: Construir una base sólida (chasis) que no se desarme al agitarla. Introducción a los Servomotores: Conectar un motor al Puerto A y probarlo manualmente desde el menú 'Port View' del Brick."
+      },
+      {
+        "fase": "CIERRE (Sesión 4)",
+        "descripcion": "Inicio del Lanzador: Montaje del primer brazo de palanca en el motor grande. Pruebas de fuerza: ¿Puede el motor levantar el brazo si le ponemos peso?"
+      }
+    ]
+  },
+  "evaluacion": {
+    "tecnica": "Desempeño",
+    "instrumento": "Rúbrica",
+    "transversalidad": "Física (Fuerza, Estática), Matemáticas (Geometría).",
+    "evidencias": "Inventario verificado, Base construida (Chasis), Motor conectado y funcionando en modo prueba."
+  },
+  "firmas": {
+    "docente": "ING. CARLOS ALBERTO JULIÁN SÁNCHEZ",
+    "director": "DRA. ADRIANA VELAZQUEZ BARRIENTOS"
+  }
+}

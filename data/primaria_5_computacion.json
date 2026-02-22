@@ -1,0 +1,100 @@
+{
+  "configuracion": {
+    "logos": {
+      "izquierda": "https://ihjaimesabines.edu.mx/wp-content/uploads/2021/06/logo_ih_3-300x106.png",
+      "derecha": "https://www.educacionchiapas.gob.mx/wp-content/uploads/2021/06/logo_se_26-1024x318.png"
+    },
+    "encabezado_texto": [
+      "SUBSECRETARIA DE EDUCACIÓN ESTATAL",
+      "DIRECCIÓN DE EDUCACIÓN BÁSICA",
+      "DEPARTAMENTO DE EDUCACIÓN PRIMARIA",
+      "JEFATURA DE SECTOR 008",
+      "SUPERVISORIA ESCOLAR 038"
+    ],
+    "lugar_fecha": "TONALÁ, CHIAPAS A 27 DE ENERO DE 2026"
+  },
+  "datos_generales": {
+    "zona_escolar": "038",
+    "sector": "008",
+    "fase": "5",
+    "grado": "5°",
+    "grupo": "A",
+    "nombre_proyecto": "El Diseñador Matemático: Mi Formulario de Estudio",
+    "metodologia": "Aprendizaje Basado en Problemas (ABP)",
+    "temporalidad": "Del 03 al 13 de Febrero de 2026"
+  },
+  "contexto": {
+    "problematica": "Los alumnos entregan trabajos académicos con formatos deficientes; no saben representar fracciones o potencias correctamente (usan '1/2' en lugar de formato vertical) y sus tablas carecen de estilo personalizado.",
+    "proposito": "Elaborar un 'Formulario de Repaso' profesional, utilizando el Editor de Ecuaciones para escritura matemática y tablas con bordes personalizados para organizar la información."
+  },
+  "curricular": {
+    "campo_formativo": "SABERES Y PENSAMIENTO CIENTÍFICO / TECNOLOGÍA",
+    "contenido": "Herramientas de productividad para el aprendizaje.",
+    "pda": "Combina herramientas de edición avanzada (tablas, fórmulas matemáticas, bordes) para estructurar y presentar información académica de manera clara y organizada.",
+    "ejes_articuladores": [
+      "Pensamiento Crítico",
+      "Apropiación de las culturas a través de la lectura y escritura"
+    ]
+  },
+  "secuencia_didactica": [
+    {
+      "fase": "MOMENTO 1: Presentemos (Identificación)",
+      "actividades": [
+        "Comparación de estilos: Se muestra un examen de matemáticas mal hecho (con diagonales y texto chueco) y uno de libro de texto. Pregunta: ¿Cómo hacen los libros para que la fracción se vea derechita?",
+        "Introducción al problema: 'Necesitamos crear una guía de estudio para el examen, pero Word parece que solo sirve para escribir cartas'."
+      ]
+    },
+    {
+      "fase": "MOMENTO 2: Recolectemos (Saberes previos)",
+      "actividades": [
+        "Exploración de la Cinta de Opciones: Buscar en la pestaña 'Insertar'. ¿Alguien ve el símbolo de Pi (π)? Introducción al 'Editor de Ecuaciones'.",
+        "Tablas: ¿Saben cómo pintar solo la línea de abajo de una celda y quitar las demás? (Bordes y Sombreado)."
+      ]
+    },
+    {
+      "fase": "MOMENTO 3: Formulemos el problema",
+      "actividades": [
+        "Reto Específico: Diseñar una hoja que contenga: 3 fórmulas de áreas (Triángulo, Cuadrado, Círculo) bien escritas y una tabla de horarios con bordes de colores."
+      ]
+    },
+    {
+      "fase": "MOMENTO 4: Organicemos la experiencia",
+      "actividades": [
+        "Ruta de trabajo: Primero configuramos la página. Segundo, insertamos la tabla de contenidos. Tercero, usamos el editor para las fórmulas complejas.",
+        "Acuerdo de formato: Todos usaremos fuente Arial 12, pero los colores de la tabla son libres."
+      ]
+    },
+    {
+      "fase": "MOMENTO 5: Vivamos la experiencia (Práctica)",
+      "actividades": [
+        "Inserción de Fórmulas: Clic en Insertar > Ecuación. Practicar la estructura de 'Fracción' (apilada) y 'Índice' (potencias). Escribir la fórmula del área del círculo (A=πr²).",
+        "Diseño de Tablas: Crear una tabla de 3x3. Seleccionar la tabla > Diseño de Tabla > Bordes. Cambiar el estilo de línea (doble, gruesa) y el color de la pluma. Aplicar bordes solo externos o internos.",
+        "Sombreado: Aplicar color de relleno a los encabezados de la tabla para resaltar los títulos."
+      ]
+    },
+    {
+      "fase": "MOMENTO 6: Resultados y análisis",
+      "actividades": [
+        "Revisión por pares: Intercambian computadoras. ¿Se entienden las fórmulas? ¿La tabla se ve ordenada?",
+        "Reflexión: ¿Por qué es importante que las matemáticas se vean claras? (Para no confundir un número con otro)."
+      ]
+    }
+  ],
+  "cierre": {
+    "materiales": "Computadoras con Word, Libro de matemáticas (para copiar fórmulas), Proyector.",
+    "evaluacion": {
+      "tecnica": "Desempeño",
+      "instrumento": "Rúbrica",
+      "indicadores": [
+        "Utiliza el Editor de Ecuaciones para insertar fracciones y potencias correctamente.",
+        "Personaliza los bordes y el sombreado de las tablas (no usa el estilo predeterminado).",
+        "La estructura del documento facilita la lectura y el estudio."
+      ]
+    },
+    "observaciones": "Si algún alumno tiene dificultad con el mouse, enseñar los atajos de teclado para copiar y pegar fórmulas."
+  },
+  "firmas": {
+    "docente": "ING. CARLOS ALBERTO JULIÁN SÁNCHEZ",
+    "director": "DR. MANUEL ALEXANDER DOMÍNGUEZ MORALES"
+  }
+}

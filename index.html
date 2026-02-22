@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+        body { font-family: 'Roboto', sans-serif; -webkit-print-color-adjust: exact; }
+        .borde-tabla { border: 1px solid black; }
+        @media print {
+            .page-break { page-break-before: always; }
+        }
+    </style>
+</head>
+<body class="bg-gray-100 p-8 text-xs"> <div class="max-w-[21.59cm] mx-auto bg-white shadow-lg p-8 mb-4 min-h-[27.94cm]">
+        
+        <header class="flex justify-between items-center mb-4 border-b-2 border-black pb-2">
+            <div class="w-1/5 flex justify-center">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/f/fc/SEP_Logo_2019.svg" alt="SEP" class="h-16">
+            </div>
+            
+            <div class="w-3/5 text-center font-bold text-xs uppercase leading-tight">
+                <p>SUBSECRETARIA DE EDUCACIÓN ESTATAL</p>
+                <p>DIRECCIÓN DE EDUCACIÓN BÁSICA</p>
+                <p>DEPARTAMENTO DE EDUCACIÓN PRIMARIA</p>
+                <p>JEFATURA DE SECTOR 008</p>
+                <p>SUPERVISORIA ESCOLAR 038</p>
+            </div>
+
+            <div class="w-1/5 flex justify-center">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Logo_Chiapas.svg/1200px-Logo_Chiapas.svg.png" alt="Chiapas" class="h-16">
+            </div>
+        </header>
+
+        <div class="grid grid-cols-4 gap-0 border border-black mb-4">
+            <div class="p-1 border-r border-b border-black font-bold bg-gray-200">Zona Escolar:</div>
+            <div class="p-1 border-r border-b border-black">038</div>
+            <div class="p-1 border-r border-b border-black font-bold bg-gray-200">Sector:</div>
+            <div class="p-1 border-b border-black">008</div>
+
+            <div class="p-1 border-r border-b border-black font-bold bg-gray-200">Fase:</div>
+            <div class="p-1 border-r border-b border-black">3</div>
+            <div class="p-1 border-r border-b border-black font-bold bg-gray-200">Grado y Grupo:</div>
+            <div class="p-1 border-b border-black">6° A</div>
+
+            <div class="col-span-1 p-1 border-r border-b border-black font-bold bg-gray-200">Proyecto:</div>
+            <div class="col-span-3 p-1 border-b border-black font-bold">Analistas de Datos: La Encuesta de la Clase</div>
+
+            <div class="col-span-1 p-1 border-r border-b border-black font-bold bg-gray-200">Metodología:</div>
+            <div class="col-span-3 p-1 border-b border-black">Aprendizaje Basado en Proyectos Comunitarios</div>
+
+            <div class="col-span-4 p-1 border-b border-black bg-gray-100 font-bold text-center">PROBLEMÁTICA Y PROPÓSITO</div>
+            <div class="col-span-4 p-2 border-b border-black text-justify">
+                <strong>Problema:</strong> Ante una gran cantidad de opiniones... <br>
+                <strong>Propósito:</strong> Que el alumno gestione una base de datos...
+            </div>
+            
+            <div class="col-span-1 p-1 border-r border-black font-bold bg-gray-200">Tiempo:</div>
+            <div class="col-span-3 p-1">12 al 29 de Enero 2026</div>
+        </div>
+
+        <table class="w-full border-collapse border border-black mb-4 text-xs">
+            <thead>
+                <tr class="bg-gray-200">
+                    <th class="border border-black p-1 w-1/4">Campos Formativos</th>
+                    <th class="border border-black p-1 w-1/4">Contenido</th>
+                    <th class="border border-black p-1 w-1/2">PDA</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="border border-black p-2 align-top font-bold text-center">SABERES Y PENSAMIENTO CIENTÍFICO</td>
+                    <td class="border border-black p-2 align-top">Organización e interpretación de datos (Estadística).</td>
+                    <td class="border border-black p-2 align-top text-justify">Recopila datos de su entorno, los procesa en tablas utilizando fórmulas estadísticas...</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="mb-4">
+            <h3 class="font-bold border border-black bg-gray-200 p-1 text-center">SECUENCIA DIDÁCTICA</h3>
+            <div class="border-l border-r border-b border-black p-2">
+                <div class="mb-2">
+                    <span class="font-bold text-blue-800">FASE 1: Presentemos</span>
+                    <ul class="list-disc ml-5 mt-1">
+                        <li>Detonante: Pregunta real "¿Cuál es el videojuego favorito?".</li>
+                        <li>Problema: "Tenemos muchos datos, pero no información".</li>
+                    </ul>
+                </div>
+                <div class="mb-2">
+                    <span class="font-bold text-blue-800">FASE 2: Recolectemos</span>
+                    <ul class="list-disc ml-5 mt-1">
+                        <li>Encuesta rápida en el pizarrón.</li>
+                        <li>Recuperación de saberes previos de 5to grado.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-8 grid grid-cols-2 gap-8 text-center break-inside-avoid">
+            <div>
+                <div class="border-t border-black w-3/4 mx-auto pt-1 font-bold">CARLOS ALBERTO JULIÁN SÁNCHEZ</div>
+                <div class="text-[10px]">DOCENTE</div>
+            </div>
+            <div>
+                <div class="border-t border-black w-3/4 mx-auto pt-1 font-bold">DR. MANUEL A. DOMÍNGUEZ</div>
+                <div class="text-[10px]">DIRECTOR</div>
+            </div>
+        </div>
+        
+        <div class="text-center mt-4 text-[10px] italic">
+            TONALÁ, CHIAPAS A 7 DE FEBRERO DE 2026
+        </div>
+
+    </div>
+</body>
+</html>

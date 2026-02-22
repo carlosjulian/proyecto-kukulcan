@@ -1,0 +1,73 @@
+{
+  "configuracion": {
+    "logos": {
+      "izquierda": "https://ihjaimesabines.edu.mx/wp-content/uploads/2021/06/logo_ih_3-300x106.png",
+      "derecha": "https://www.educacionchiapas.gob.mx/wp-content/uploads/2021/06/logo_se_26-1024x318.png"
+    },
+    "encabezado_texto": [
+      "SUBSECRETARÍA DE EDUCACIÓN ESTATAL",
+      "DIRECCIÓN DE EDUCACIÓN MEDIA SUPERIOR",
+      "“INSTITUTO HISPANO JAIME SABINES”"
+    ],
+    "supervisoria": "NIVEL PREPARATORIA",
+    "lugar_fecha": "TONALÁ, CHIAPAS A 26 DE ENERO DE 2026"
+  },
+  "datos_generales": {
+    "docente": "ING. CARLOS ALBERTO JULIÁN SÁNCHEZ",
+    "temporalidad": "DEL 03 DE FEBRERO AL 13 DE FEBRERO DE 2026",
+    "semestre": "2°",
+    "uac": "CULTURA DIGITAL II",
+    "grupo": "A",
+    "sesiones": "4"
+  },
+  "curricular": {
+    "progresion": "1. Utiliza herramientas digitales para comunicarse y colaborar en el desarrollo de proyectos y actividades de acuerdo con sus necesidades y contextos.",
+    "categorias": [
+      "Comunicación y Colaboración",
+      "Creatividad Digital"
+    ],
+    "subcategorias": [
+      "Comunicación Digital",
+      "Herramientas de Productividad"
+    ],
+    "aprendizaje_trayectoria": "Se asume como ciudadano digital con una postura crítica e informada que le permite adaptarse a la disponibilidad de recursos y diversidad de contextos.",
+    "metas_aprendizaje": [
+      "M1. Utiliza herramientas, servicios y medios digitales para crear contenidos, difundir información, potenciar su creatividad e innovación.",
+      "M2. Colabora en comunidades virtuales para impulsar el aprendizaje autónomo."
+    ],
+    "contenidos": "Herramientas de colaboración en la nube (Google Drive/Docs). Introducción al entorno de programación LEGO Mindstorms (Interfaz Digital)."
+  },
+  "contexto": {
+    "problematica": "Los alumnos inician el semestre con poco conocimiento sobre cómo gestionar un proyecto tecnológico de forma colaborativa. Desconocen cómo usar software para bocetar o planear la construcción de un robot antes de tocar las piezas físicas."
+  },
+  "didactica": {
+    "preguntas_detonadoras": "¿Cómo nos organizamos digitalmente para construir un robot sin perder piezas ni ideas?",
+    "ambientes": "Laboratorio de Cómputo y Aula de Medios.",
+    "recursos": "Computadoras, Proyector, Software LEGO Mindstorms EV3, Google Workspace.",
+    "estrategias": "Aprendizaje Basado en Proyectos (Fase de Planeación), Trabajo Colaborativo.",
+    "situaciones": [
+      {
+        "fase": "APERTURA (Sesión 1)",
+        "descripcion": "Encuadre de la UAC. Dinámica de integración digital: Creación de carpetas compartidas en Drive para el equipo de Robótica. Lluvia de ideas digital sobre 'Qué es un Lanzador de Pelotas' usando una pizarra virtual (Jamboard o similar)."
+      },
+      {
+        "fase": "DESARROLLO (Sesión 2-3)",
+        "descripcion": "Exploración de la Interfaz LEGO EV3: Los alumnos abren el software y reconocen los bloques de acción (Motores). Reto de Lógica: Diseñar en pantalla (sin el robot) una secuencia de bloques que teóricamente haría girar un motor por 3 segundos."
+      },
+      {
+        "fase": "CIERRE (Sesión 4)",
+        "descripcion": "Presentación del 'Plan Digital': Cada equipo expone en PDF su boceto del lanzador y la lista de materiales (piezas) que creen necesitar, creada en una hoja de cálculo."
+      }
+    ]
+  },
+  "evaluacion": {
+    "tecnica": "Observación",
+    "instrumento": "Lista de Cotejo",
+    "transversalidad": "Pensamiento Matemático (Lógica de programación), Lengua y Comunicación (Expresión de ideas técnicas).",
+    "evidencias": "Carpeta de Drive organizada, Boceto digital del lanzador, Primer programa 'Hola Mundo' en EV3."
+  },
+  "firmas": {
+    "docente": "ING. CARLOS ALBERTO JULIÁN SÁNCHEZ",
+    "director": "DRA. ADRIANA VELAZQUEZ BARRIENTOS"
+  }
+}

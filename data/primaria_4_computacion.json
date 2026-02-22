@@ -1,0 +1,100 @@
+{
+  "configuracion": {
+    "logos": {
+      "izquierda": "https://ihjaimesabines.edu.mx/wp-content/uploads/2021/06/logo_ih_3-300x106.png",
+      "derecha": "https://www.educacionchiapas.gob.mx/wp-content/uploads/2021/06/logo_se_26-1024x318.png"
+    },
+    "encabezado_texto": [
+      "SUBSECRETARIA DE EDUCACIÓN ESTATAL",
+      "DIRECCIÓN DE EDUCACIÓN BÁSICA",
+      "DEPARTAMENTO DE EDUCACIÓN PRIMARIA",
+      "JEFATURA DE SECTOR 008",
+      "SUPERVISORIA ESCOLAR 038"
+    ],
+    "lugar_fecha": "TONALÁ, CHIAPAS A 27 DE ENERO DE 2026"
+  },
+  "datos_generales": {
+    "zona_escolar": "038",
+    "sector": "008",
+    "fase": "4",
+    "grado": "4°",
+    "grupo": "B",
+    "nombre_proyecto": "Turistas en Tonalá: Mi Folleto Digital",
+    "metodologia": "Aprendizaje Basado en Problemas (ABP)",
+    "temporalidad": "Del 03 al 13 de Febrero de 2026"
+  },
+  "contexto": {
+    "problematica": "Al elaborar documentos, los alumnos enfrentan frustración porque las imágenes 'rompen' el texto. Sus trabajos carecen de estética visual y no logran integrar imagen y texto de manera profesional para comunicar un mensaje.",
+    "proposito": "Crear un tríptico turístico sobre Tonalá en Word, dominando las herramientas de ajuste de imagen (estrecho, transparente, marca de agua) para lograr un diseño editorial atractivo."
+  },
+  "curricular": {
+    "campo_formativo": "LENGUAJES / TECNOLOGÍA",
+    "contenido": "Creación y edición de documentos digitales.",
+    "pda": "Utiliza herramientas de edición de imágenes en procesadores de texto (ajuste, transparencia, efectos) para organizar información visual y textual de manera coherente.",
+    "ejes_articuladores": [
+      "Apropiación de las culturas a través de la lectura y escritura",
+      "Artes y experiencias estéticas"
+    ]
+  },
+  "secuencia_didactica": [
+    {
+      "fase": "MOMENTO 1: Presentemos (Reflexión inicial)",
+      "actividades": [
+        "Detonante visual: Se muestra un documento de Word desordenado (imágenes tapando letras) y un folleto profesional turístico. Pregunta: ¿Cuál se ve mejor? ¿Por qué en el primero la imagen 'estorba'?",
+        "Lectura de la realidad: Tonalá tiene lugares hermosos (Puerto Arista, Boca del Cielo), pero necesitamos aprender a presentarlos bien en papel."
+      ]
+    },
+    {
+      "fase": "MOMENTO 2: Recolectemos (Saberes previos)",
+      "actividades": [
+        "Exploración técnica: ¿Quién sabe cómo mover una imagen libremente por la hoja? Se invita a un alumno a intentarlo en el proyector (generalmente no pueden porque está 'En línea con el texto').",
+        "Lluvia de herramientas: Identificar en la pestaña 'Formato de imagen' los botones de 'Ajustar texto' y 'Color'."
+      ]
+    },
+    {
+      "fase": "MOMENTO 3: Formulemos el problema",
+      "actividades": [
+        "Definición del Reto: 'Nuestra misión es diseñar un folleto donde el texto rodee a las imágenes elegantemente y tengamos el escudo de la escuela como fondo suave (marca de agua)'."
+      ]
+    },
+    {
+      "fase": "MOMENTO 4: Organicemos la experiencia",
+      "actividades": [
+        "Planificación Editorial: 1. Buscar imágenes de Tonalá. 2. Escribir el texto descriptivo. 3. Aplicar formato de imagen. 4. Aplicar efectos artísticos.",
+        "Distribución de tareas: Trabajo individual en computadoras, pero con apoyo de pares para dudas de diseño."
+      ]
+    },
+    {
+      "fase": "MOMENTO 5: Vivamos la experiencia (Indagación técnica)",
+      "actividades": [
+        "Práctica guiada - Ajuste de Texto: Insertar imagen y cambiar ajuste a 'Estrecho' para que las letras abracen la foto. Luego probar 'Delante del texto' para logotipos.",
+        "Técnica de Marca de Agua: Insertar el escudo de la escuela, usar la herramienta 'Color' > 'Decolorar' (Transparencia) y enviarlo 'Detrás del texto' para que sirva de fondo sin estorbar la lectura.",
+        "Efectos visuales: Aplicar 'Efectos artísticos' (boceto de lápiz o iluminado) a una foto del parque central."
+      ]
+    },
+    {
+      "fase": "MOMENTO 6: Resultados y análisis",
+      "actividades": [
+        "Galería digital: Se proyectan los folletos terminados. Se analiza: ¿Es legible el texto sobre la marca de agua? ¿Las imágenes están bien acomodadas?",
+        "Conclusión técnica: El ajuste de texto es la clave para dejar de pelear con Word."
+      ]
+    }
+  ],
+  "cierre": {
+    "materiales": "Computadoras con Microsoft Word, Imágenes de Tonalá pre-descargadas, Proyector.",
+    "evaluacion": {
+      "tecnica": "Análisis de producto",
+      "instrumento": "Lista de cotejo",
+      "indicadores": [
+        "Aplica correctamente el ajuste 'Estrecho' o 'Cuadrado' para integrar texto e imagen.",
+        "Logra el efecto de marca de agua (transparencia y posición detrás del texto).",
+        "Utiliza efectos artísticos para mejorar la estética del documento."
+      ]
+    },
+    "observaciones": "Recordar a los alumnos que 'Marca de agua' a veces está en la pestaña Diseño, pero enseñarles a hacerlo manual (Imagen detrás + Decolorar) les da más control."
+  },
+  "firmas": {
+    "docente": "ING. CARLOS ALBERTO JULIÁN SÁNCHEZ",
+    "director": "DR. MANUEL ALEXANDER DOMÍNGUEZ MORALES"
+  }
+}

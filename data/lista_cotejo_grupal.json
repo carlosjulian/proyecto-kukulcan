@@ -1,0 +1,54 @@
+{
+  "tipo_documento": "lista_cotejo_grupal",
+  "configuracion": {
+    "logos": {
+      "izquierda": "https://ihjaimesabines.edu.mx/wp-content/uploads/2021/06/logo_ih_3-300x106.png",
+      "derecha": "https://www.educacionchiapas.gob.mx/wp-content/uploads/2021/06/logo_se_26-1024x318.png"
+    },
+    "encabezado_texto": [
+      "SUBSECRETARÍA DE EDUCACIÓN ESTATAL",
+      "DIRECCIÓN DE EDUCACIÓN BÁSICA",
+      "DEPARTAMENTO DE EDUCACIÓN SECUNDARIA",
+      "SUPERVISORIA ESCOLAR 011",
+      "“INSTITUTO HISPANO JAIME SABINES”"
+    ],
+    "lugar_fecha": "TONALÁ, CHIAPAS"
+  },
+  "info_curso": {
+    "materia": "ROBÓTICA Y TECNOLOGÍA",
+    "grado_grupo": "1° GRADO - GRUPO A",
+    "bloque": "PRIMER PARCIAL",
+    "docente": "ING. CARLOS ALBERTO JULIÁN SÁNCHEZ"
+  },
+  "criterios_leyenda": [
+    { "id": "C1", "titulo": "MATERIAL", "desc": "Trae su kit completo y bitácora." },
+    { "id": "C2", "titulo": "DISCIPLINA", "desc": "Trabaja en orden y respeta reglas." },
+    { "id": "C3", "titulo": "DESEMPEÑO", "desc": "Arma/Programa y cumple el reto." },
+    { "id": "C4", "titulo": "LIMPIEZA", "desc": "Deja su área limpia y ordenada." }
+  ],
+  "alumnos": [
+    "Aguilar Nataren Rene Aquiles",
+    "Arreola Mayoral Aline",
+    "Avendaño Lopez Amy Guadalupe",
+    "Barragan Moscoso Emmanuel",
+    "Cigarroa Cigarroa Johana Paulette",
+    "De Lucio Santos Aldrish Manuel",
+    "Espinosa Lopez Danna Paola",
+    "Gonzalez Garcia Pablo Damian",
+    "Gutierrez Abosaid Ambar Guadalupe",
+    "Herrera Jimenez Anahi Montserrat",
+    "Jimenez Gallegos Diego Alberto",
+    "Jimenez Gallegos Alvaro Emilio",
+    "Kanter Martinez Emiliano",
+    "Lucero Santos Luis Antonio",
+    "Martinez Hernandez Mayra Justine",
+    "MARTINEZ GOMEZ SEBASTIAN",
+    "Medina Santos Marina Valentina",
+    "Orozco Gutierrez Cecilia Yael",
+    "Ortiz Cruz Carlos Octavio",
+    "Palomeque Navarro Lia Gabriela",
+    "Perez Arias Natanael De Jesus",
+    "Trujillo Camejo Ximena",
+    "Vazquez De Los Santos Benjamin"
+  ]
+}

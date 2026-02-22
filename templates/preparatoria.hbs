@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+        body { 
+            font-family: 'Roboto', sans-serif; 
+            -webkit-print-color-adjust: exact; 
+        }
+        @media print {
+            .page-break { page-break-before: always; }
+            .avoid-break { break-inside: avoid; }
+        }
+        /* ESTILOS DE TABLA PARA LÍNEAS PERFECTAS */
+        table {
+            width: 100%;
+            border-collapse: collapse; /* Esto fusiona los bordes para que sean líneas finas y únicas */
+            border: 2px solid black; /* Borde exterior grueso */
+            margin-bottom: 1rem;
+        }
+        th, td {
+            border: 1px solid black; /* Borde interior definido */
+            padding: 4px 6px;
+            font-size: 10px;
+            vertical-align: middle; /* Centrado vertical por defecto */
+        }
+        /* Estilo para los Títulos (Celdas oscuras) */
+        .th-header {
+            background-color: #660033;
+            color: white;
+            font-weight: bold;
+            text-transform: uppercase;
+            text-align: center;
+            width: 20%; /* Ancho estándar para etiquetas */
+        }
+        /* Estilo para el contenido (Celdas blancas) */
+        .td-data {
+            background-color: white;
+            color: black;
+            text-align: left;
+        }
+        /* Clase para textos largos que deben justificarse */
+        .text-justify-custom {
+            text-align: justify;
+            line-height: 1.2;
+        }
+    </style>
+</head>
+<body class="bg-white">
+
+    <div class="max-w-[21.59cm] mx-auto p-8 min-h-[27.94cm]">
+        
+        <header class="flex justify-between items-center mb-4 pb-2 border-b-2 border-black">
+            <div class="w-1/5 flex justify-center">
+                <img src="{{configuracion.logos.izquierda}}" class="h-16 object-contain">
+            </div>
+            <div class="w-3/5 text-center font-bold text-[10px] uppercase leading-tight">
+                <p>SUBSECRETARÍA DE EDUCACIÓN ESTATAL</p>
+                <p>DIRECCIÓN DE EDUCACIÓN MEDIA SUPERIOR</p>
+                <p>“INSTITUTO HISPANO JAIME SABINES”</p>
+                <p class="mt-1">{{configuracion.supervisoria}}</p>
+            </div>
+            <div class="w-1/5 flex justify-center">
+                <img src="{{configuracion.logos.derecha}}" class="h-16 object-contain">
+            </div>
+        </header>
+
+        <table>
+            <tr>
+                <th class="th-header">DOCENTE:</th>
+                <td class="td-data font-bold" colspan="2">{{datos_generales.docente}}</td>
+                <td class="td-data text-right italic" colspan="1">{{configuracion.lugar_fecha}}</td>
+            </tr>
+
+            <tr>
+                <th class="th-header">TEMPORALIDAD:</th>
+                <td class="td-data font-bold text-center" colspan="3">{{datos_generales.temporalidad}}</td>
+            </tr>
+
+            <tr>
+                <th class="th-header" style="width: 15%;">SEMESTRE:</th>
+                <td class="td-data text-center" style="width: 10%;">{{datos_generales.semestre}}</td>
+                <th class="th-header" style="width: 15%;">UAC:</th>
+                <td class="td-data text-center font-bold">{{datos_generales.uac}}</td>
+            </tr>
+            <tr>
+                <th class="th-header">GRUPO:</th>
+                <td class="td-data text-center">{{datos_generales.grupo}}</td>
+                <th class="th-header">SESIONES:</th>
+                <td class="td-data text-center">{{datos_generales.sesiones}}</td>
+            </tr>
+
+            <tr>
+                <th class="th-header">PROGRESIÓN:</th>
+                <td class="td-data text-justify-custom" colspan="3">{{curricular.progresion}}</td>
+            </tr>
+
+            <tr>
+                <th class="th-header">PROBLEMÁTICA CENTRAL:</th>
+                <td class="td-data text-justify-custom italic bg-gray-50" colspan="3">{{contexto.problematica}}</td>
+            </tr>
+
+            <tr>
+                <th class="th-header">CATEGORÍAS:</th>
+                <td class="td-data">
+                    <ul class="list-disc ml-4">
+                        {{#each curricular.categorias}}<li>{{this}}</li>{{/each}}
+                    </ul>
+                </td>
+                <th class="th-header">SUBCATEGORÍAS:</th>
+                <td class="td-data">
+                    <ul class="list-disc ml-4">
+                        {{#each curricular.subcategorias}}<li>{{this}}</li>{{/each}}
+                    </ul>
+                </td>
+            </tr>
+
+            <tr>
+                <th class="th-header" colspan="4" style="background-color: #333; color: white;">APRENDIZAJE DE TRAYECTORIA</th>
+            </tr>
+            <tr>
+                <td class="td-data text-justify-custom" colspan="4" style="padding: 8px;">{{curricular.aprendizaje_trayectoria}}</td>
+            </tr>
+            <tr>
+                <th class="th-header" colspan="4" style="background-color: #333; color: white;">METAS DE APRENDIZAJE</th>
+            </tr>
+            <tr>
+                <td class="td-data" colspan="4" style="padding: 8px;">
+                    <ul class="list-disc ml-5">
+                        {{#each curricular.metas_aprendizaje}}<li>{{this}}</li>{{/each}}
+                    </ul>
+                </td>
+            </tr>
+
+            <tr>
+                <th class="th-header">CONTENIDOS FUNDAMENTALES:</th>
+                <td class="td-data text-justify-custom" colspan="3">{{curricular.contenidos}}</td>
+            </tr>
+
+            <tr>
+                <th class="th-header">PREGUNTAS DETONADORAS:</th>
+                <td class="td-data text-center italic" colspan="3">"{{didactica.preguntas_detonadoras}}"</td>
+            </tr>
+            <tr>
+                <th class="th-header">AMBIENTES DE APRENDIZAJE:</th>
+                <td class="td-data" colspan="3">{{didactica.ambientes}}</td>
+            </tr>
+        </table>
+
+        <table class="mb-4">
+            <thead>
+                <tr>
+                    <th class="th-header" style="background-color: #444; width: 100%;">SITUACIONES DE APRENDIZAJE (Secuencia Didáctica)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="td-data p-4">
+                        {{#each didactica.situaciones}}
+                        <div class="mb-3 avoid-break border-b border-gray-300 pb-2 last:border-0">
+                            <span class="font-bold text-[#660033] uppercase block mb-1">{{this.fase}}</span>
+                            <p class="text-justify leading-snug">{{this.descripcion}}</p>
+                        </div>
+                        {{/each}}
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+
+        <table class="mb-4">
+            <tr>
+                <th class="th-header" style="width: 33%;">EVALUACIÓN FORMATIVA</th>
+                <th class="th-header" style="width: 33%;">TRANSVERSALIDAD</th>
+                <th class="th-header" style="width: 33%;">EVIDENCIAS ESPERADAS</th>
+            </tr>
+            <tr>
+                <td class="td-data align-top h-24">
+                    <p class="mb-1"><strong>Técnica:</strong> {{evaluacion.tecnica}}</p>
+                    <p><strong>Instrumento:</strong> {{evaluacion.instrumento}}</p>
+                </td>
+                <td class="td-data align-top text-justify">
+                    {{evaluacion.transversalidad}}
+                </td>
+                <td class="td-data align-middle text-center text-[#660033] font-bold">
+                    {{evaluacion.evidencias}}
+                </td>
+            </tr>
+        </table>
+
+        <table class="mb-4">
+            <tr>
+                <th class="th-header" style="width: 50%;">RECURSOS DIDÁCTICOS</th>
+                <th class="th-header" style="width: 50%;">ESTRATEGIAS DIDÁCTICAS</th>
+            </tr>
+            <tr>
+                <td class="td-data align-top h-16">
+                    {{didactica.recursos}}
+                </td>
+                <td class="td-data align-top">
+                    {{didactica.estrategias}}
+                </td>
+            </tr>
+        </table>
+
+        <div class="mt-8 grid grid-cols-2 gap-20 text-center avoid-break">
+            <div>
+                <div class="border-t border-black w-3/4 mx-auto pt-2 font-bold uppercase text-[11px]">{{firmas.docente}}</div>
+                <div class="text-[9px] text-gray-600">DOCENTE</div>
+            </div>
+            <div>
+                <div class="border-t border-black w-3/4 mx-auto pt-2 font-bold uppercase text-[11px]">{{firmas.director}}</div>
+                <div class="text-[9px] text-gray-600">DIRECTORA TÉCNICA</div>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>

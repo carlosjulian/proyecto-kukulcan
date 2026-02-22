@@ -1,0 +1,73 @@
+{
+  "configuracion": {
+    "logos": {
+      "izquierda": "https://ihjaimesabines.edu.mx/wp-content/uploads/2021/06/logo_ih_3-300x106.png",
+      "derecha": "https://www.educacionchiapas.gob.mx/wp-content/uploads/2021/06/logo_se_26-1024x318.png"
+    },
+    "encabezado_texto": [
+      "SUBSECRETARÍA DE EDUCACIÓN ESTATAL",
+      "DIRECCIÓN DE EDUCACIÓN MEDIA SUPERIOR",
+      "“INSTITUTO HISPANO JAIME SABINES”"
+    ],
+    "supervisoria": "NIVEL PREPARATORIA",
+    "lugar_fecha": "TONALÁ, CHIAPAS A 26 DE ENERO DE 2026"
+  },
+  "datos_generales": {
+    "docente": "ING. CARLOS ALBERTO JULIÁN SÁNCHEZ",
+    "temporalidad": "DEL 03 DE FEBRERO AL 13 DE FEBRERO DE 2026",
+    "semestre": "4°",
+    "uac": "ROBÓTICA (EXTRACURRICULAR)",
+    "grupo": "A",
+    "sesiones": "4"
+  },
+  "curricular": {
+    "progresion": "N/A (Taller Avanzado): Diseño mecánico de sistemas de lanzamiento utilizando principios de física aplicada (Torque y Velocidad).",
+    "categorias": [
+      "Pensamiento Sistémico",
+      "Creatividad Digital"
+    ],
+    "subcategorias": [
+      "Prototipado",
+      "Mecánica Automatizada"
+    ],
+    "aprendizaje_trayectoria": "Diseña y construye soluciones robóticas complejas integrando sensores y actuadores para realizar tareas de precisión.",
+    "metas_aprendizaje": [
+      "Comprende y aplica la relación de engranajes para aumentar la velocidad o la fuerza de un mecanismo.",
+      "Construye un mecanismo de disparo funcional utilizando piezas LEGO Technic."
+    ],
+    "contenidos": "Transmisión de movimiento. Tren de engranajes (Reductor vs Multiplicador). Estabilidad estructural."
+  },
+  "contexto": {
+    "problematica": "Los alumnos necesitan construir una máquina capaz de lanzar objetos a distancia. El reto es que un motor conectado directo no tiene la velocidad suficiente (necesita 'chicoteo') o la fuerza suficiente. Deben aprender a usar engranajes."
+  },
+  "didactica": {
+    "preguntas_detonadoras": "¿Cómo hacemos que un motor lento lance algo rápido? ¿Qué pasa si usamos un engranaje grande moviendo a uno pequeño?",
+    "ambientes": "Laboratorio de Robótica.",
+    "recursos": "Kits LEGO Mindstorms EV3, Pelotas o proyectiles seguros.",
+    "estrategias": "Aprendizaje Basado en Indagación, Prototipado Rápido.",
+    "situaciones": [
+      {
+        "fase": "APERTURA (Sesión 1)",
+        "descripcion": "Análisis del Reto Físico: Revisión del kit. Identificación de engranajes (8, 16, 24, 40 dientes). Teoría rápida: Engranaje Conductor vs Conducido."
+      },
+      {
+        "fase": "DESARROLLO (Sesión 2-3)",
+        "descripcion": "Prototipado del Gatillo: Construcción del mecanismo de disparo. Los alumnos experimentan con una relación de transmisión para ganar velocidad (Multiplicación). Ensamblaje de la estructura base que sostendrá el cañón."
+      },
+      {
+        "fase": "CIERRE (Sesión 4)",
+        "descripcion": "Pruebas de Mecanismo Manual: Antes de programar, giramos los engranajes con la mano. ¿Se traba? ¿Dispara? Ajuste de fricción y refuerzo de la estructura con vigas cruzadas."
+      }
+    ]
+  },
+  "evaluacion": {
+    "tecnica": "Demostración Práctica",
+    "instrumento": "Lista de Cotejo",
+    "transversalidad": "Física (Cinemática, Dinámica).",
+    "evidencias": "Mecanismo de engranajes funcional, Estructura del disparador ensamblada."
+  },
+  "firmas": {
+    "docente": "ING. CARLOS ALBERTO JULIÁN SÁNCHEZ",
+    "director": "DRA. ADRIANA VELAZQUEZ BARRIENTOS"
+  }
+}

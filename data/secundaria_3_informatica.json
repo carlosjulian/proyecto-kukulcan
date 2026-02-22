@@ -1,0 +1,104 @@
+{
+  "configuracion": {
+    "logos": {
+      "izquierda": "https://ihjaimesabines.edu.mx/wp-content/uploads/2021/06/logo_ih_3-300x106.png",
+      "derecha": "https://www.educacionchiapas.gob.mx/wp-content/uploads/2021/06/logo_se_26-1024x318.png"
+    },
+    "encabezado_texto": [
+      "SUBSECRETARÍA DE EDUCACIÓN ESTATAL",
+      "DIRECCIÓN DE EDUCACIÓN BÁSICA",
+      "DEPARTAMENTO DE EDUCACIÓN SECUNDARIA",
+      "SUPERVISORIA ESCOLAR 011",
+      "“INSTITUTO HISPANO JAIME SABINES”"
+    ],
+    "lugar_fecha": "TONALÁ, CHIAPAS A 26 DE ENERO DE 2026"
+  },
+  "datos_generales": {
+    "zona_escolar": "011",
+    "sector": "01",
+    "fase": "6",
+    "grado": "3°",
+    "grupo": "A",
+    "nombre_proyecto": "App Management: Automatización Total",
+    "metodologia": "Aprendizaje Basado en Problemas (ABP)",
+    "escenario": "Laboratorio de Cómputo",
+    "organizacion": "Equipos de 2 integrantes",
+    "productos": "Interfaz de gestión con macros (Botones funcionales).",
+    "temporalidad": "Del 03 al 13 de Febrero de 2026"
+  },
+  "contexto": {
+    "problematica": "En procesos administrativos simulados, los alumnos pierden tiempo realizando tareas repetitivas (borrar formulario, copiar datos a histórico, imprimir). Desconocen que Excel puede 'aprender' a hacer estas tareas por ellos, transformando la hoja de cálculo en una aplicación interactiva.",
+    "proposito": "Desarrollar una 'App de Gestión' dentro de Excel, utilizando la Grabadora de Macros y Controles de Formulario (Botones) para automatizar procesos de captura, limpieza y almacenamiento de información."
+  },
+  "curricular": {
+    "campo_formativo": "DE LO HUMANO Y LO COMUNITARIO / TECNOLOGÍA",
+    "contenido": "Evaluación de sistemas tecnológicos (Eficiencia y Automatización).",
+    "pda": "Participa en la evaluación interna y externa de sistemas tecnológicos para mejorar su eficiencia, eficacia, fiabilidad y factibilidad desde un enfoque sustentable (Ahorro de tiempo y recursos).",
+    "ejes_articuladores": [
+      "Pensamiento Crítico",
+      "Artes y experiencias estéticas (Diseño de Interfaces de Usuario - UI)"
+    ]
+  },
+  "secuencia_didactica": [
+    {
+      "fase": "MOMENTO 1: Presentemos",
+      "actividades": [
+        "Demostración de Poder: El docente muestra una hoja con un botón 'Limpiar'. Llena datos, presiona el botón y todo se borra al instante. Pregunta: '¿Hice magia o programación?'.",
+        "Concepto: Introducción a la Automatización. 'Si lo tienes que hacer más de 3 veces, automatízalo'."
+      ]
+    },
+    {
+      "fase": "MOMENTO 2: Recolectemos",
+      "actividades": [
+        "Habilitando el Entorno: ¿Dónde están las herramientas secretas? Activación de la pestaña 'Programador' o 'Desarrollador' en la Cinta de Opciones.",
+        "Concepto de Macro: Explicación sencilla: 'Es una grabadora que memoriza tus clics y teclado para repetirlos cuando tú digas'."
+      ]
+    },
+    {
+      "fase": "MOMENTO 3: Formulemos el problema",
+      "actividades": [
+        "Diseño de la App: Vamos a crear un 'Sistema de Registro de Visitas'. Necesitamos un formulario bonito y una base de datos histórica.",
+        "Problema a resolver: Cuando llega una visita nueva, hay que: 1. Copiar sus datos a la hoja 'Historial'. 2. Borrar el formulario para el siguiente. ¡Todo con 1 clic!"
+      ]
+    },
+    {
+      "fase": "MOMENTO 4: Organicemos la experiencia",
+      "actividades": [
+        "Arquitectura del Software: Hoja 1 (Interfaz/Dashboard), Hoja 2 (Base de Datos).",
+        "Planeación de la Macro: Escribir el algoritmo en papel antes de grabar: 'Seleccionar celdas -> Copiar -> Ir a hoja 2 -> Insertar fila -> Pegar valores -> Volver a hoja 1 -> Borrar contenido'."
+      ]
+    },
+    {
+      "fase": "MOMENTO 5: Vivamos la experiencia",
+      "actividades": [
+        "Grabación de Macros: Ejecución guiada de la Grabadora de Macros. Cuidado extremo: 'Excel graba todo, incluso si te equivocas'.",
+        "Asignación de Controles: Insertar Botones de Formulario. Asignar la macro 'Guardar_Limpiar' al botón. Personalización del botón (Color, Texto).",
+        "Seguridad: Guardar el archivo como 'Libro habilitado para macros (.xlsm)'. Explicar por qué el formato .xlsx normal borraría su trabajo."
+      ]
+    },
+    {
+      "fase": "MOMENTO 6: Resultados y análisis",
+      "actividades": [
+        "Beta Testing: Intercambio de sistemas. Intentar 'romper' la macro del compañero. ¿Funciona rápido? ¿Parpadea la pantalla? (Intro a optimización screen updating).",
+        "Reflexión Final: ¿Cómo cambia esto la forma en que trabajamos? (Productividad y reducción de tareas aburridas)."
+      ]
+    }
+  ],
+  "cierre": {
+    "materiales": "Computadoras con Excel, Proyector.",
+    "evaluacion": {
+      "tecnica": "Proyecto de Automatización",
+      "instrumento": "Rúbrica",
+      "indicadores": [
+        "Habilita correctamente la pestaña de Desarrollador.",
+        "Graba y asigna macros funcionales a botones de control.",
+        "Diseña una interfaz de usuario limpia e intuitiva (Dashboard)."
+      ]
+    },
+    "observaciones": "Advertir sobre la seguridad de macros (virus) y la importancia de habilitar contenido solo en archivos de confianza."
+  },
+  "firmas": {
+    "docente": "ING. CARLOS ALBERTO JULIÁN SÁNCHEZ",
+    "director": "DRA. ADRIANA VELAZQUEZ BARRIENTOS"
+  }
+}
